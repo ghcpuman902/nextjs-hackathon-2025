@@ -143,11 +143,23 @@ const WorldMap = ({
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 })
   const [localSelectedAirport, setLocalSelectedAirport] = useState<Airport | null>(selectedAirport)
   const [userCoords, setUserCoords] = useState<[number, number] | null>(null)
+  const [externalAirports, setExternalAirports] = useState<Airport[]>([])
   
   // Update local state when prop changes
   useEffect(() => {
     setLocalSelectedAirport(selectedAirport)
-  }, [selectedAirport])
+    
+    // If selected airport is not in the default list, add it to external airports
+    if (selectedAirport && !airports.some(a => a.icao_code === selectedAirport.icao_code)) {
+      setExternalAirports(prev => {
+        // Check if airport already exists in external list
+        if (!prev.some(a => a.icao_code === selectedAirport.icao_code)) {
+          return [...prev, selectedAirport]
+        }
+        return prev
+      })
+    }
+  }, [selectedAirport, airports])
 
   // Map adjustment parameters
   const horizontalOffset = 0
@@ -456,8 +468,9 @@ const WorldMap = ({
     highlightedAirportGroup.setAttribute('class', 'highlighted-airports')
     contentGroup.appendChild(highlightedAirportGroup)
 
-    // Draw all airports
-    airports.forEach((airport) => {
+    // Draw all airports (both default and external)
+    const allAirports = [...airports, ...externalAirports]
+    allAirports.forEach((airport) => {
       const [projX, projY] = latLonToProjected(airport.lat, airport.lon)
       const [px, py] = projectPoint([projX, projY], scale, offsetX, offsetY)
 
@@ -522,7 +535,7 @@ const WorldMap = ({
       // Remove canvas-specific code
     }
 
-  }, [airports, dimensions, localSelectedAirport, handleAirportClick, userCoords])
+  }, [airports, dimensions, localSelectedAirport, handleAirportClick, userCoords, externalAirports])
 
   return (
     <div ref={containerRef} className={`relative w-full ${className}`}>

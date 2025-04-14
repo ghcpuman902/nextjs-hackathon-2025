@@ -1,8 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { getWithType, type RedisKey } from '@/lib/redis'
+import { getWithType, setWithTTL, type RedisKey } from '@/lib/redis'
+import { getAirportFlights } from '@/app/actions/airport-data'
+import { transformAirportData } from '@/app/lib/flight-data-transform'
+import { waitUntil } from '@vercel/functions'
 
 export const dynamic = 'force-dynamic' // No caching - always fetch fresh data
-// export const maxDuration = 10 // Allow up to 10s for the API call
+export const maxDuration = 10 // Allow up to 10s for the API call
 
 // export const revalidate = 86400 // 24 hours
 
@@ -20,28 +23,73 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    // Try to get flight data from Redis
+    // Try to get flight data from Redis first
     const dataKey: RedisKey = `airport:${icaoCode}:data`
     const redisData = await getWithType<Record<string, any>>(dataKey)
     
-    if (!redisData) {
-      // Return 404 with a specific message for no data
+    if (redisData) {
+      // If we have cached data, return it immediately
+      const staticKey: RedisKey = `airport:${icaoCode}:static`
+      const staticInfo = await getWithType<Record<string, any>>(staticKey)
+
+      return NextResponse.json({
+        timestamp: Date.now(),
+        data: {
+          [`airport:${icaoCode}:data`]: redisData,
+          [`airport:${icaoCode}:static`]: staticInfo || null
+        }
+      })
+    }
+
+    // If no cached data, fetch from FlightAware API
+    const [errored, data] = await getAirportFlights(icaoCode)
+    
+    if (errored || !data) {
       return NextResponse.json(
-        { error: 'No data available for this airport', code: 'NO_DATA' },
-        { status: 404 }
+        { error: 'Failed to fetch flight data' },
+        { status: 500 }
       )
     }
 
-    // Try to get static airport info
-    const staticKey: RedisKey = `airport:${icaoCode}:static`
-    const staticInfo = await getWithType<Record<string, any>>(staticKey)
+    // Transform the data
+    const transformedData = transformAirportData(data)
+    if (!transformedData) {
+      return NextResponse.json(
+        { error: 'Failed to transform flight data' },
+        { status: 500 }
+      )
+    }
 
-    // Return structured response matching Redis key structure
+    // Add metadata
+    const enhancedData = {
+      ...transformedData,
+      metadata: {
+        lastUpdated: Date.now(),
+        timezone: 'UTC', // Default timezone
+        base_offset: 0, // Default offset
+        dst_observes: false // Default DST
+      }
+    }
+
+    // Start background process to save to Redis
+    waitUntil(
+      (async () => {
+        try {
+          // Store in Redis with 30-minute TTL
+          await setWithTTL(dataKey, enhancedData, 30 * 60)
+          console.log(`Successfully stored data for ${icaoCode}`)
+        } catch (error) {
+          console.error(`Error saving to Redis for ${icaoCode}:`, error)
+        }
+      })()
+    )
+
+    // Return the data immediately
     return NextResponse.json({
       timestamp: Date.now(),
       data: {
-        [`airport:${icaoCode}:data`]: redisData,
-        [`airport:${icaoCode}:static`]: staticInfo || null
+        [`airport:${icaoCode}:data`]: enhancedData,
+        [`airport:${icaoCode}:static`]: null // Static info will be populated on next request
       }
     })
   } catch (err) {

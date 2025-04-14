@@ -5,6 +5,25 @@ import { Search } from 'lucide-react'
 import { Airport } from './types'
 import { Input } from '@/components/ui/input'
 import { prefetchFlightData } from '../lib/client-flight-cache'
+import { getAirportDetails } from '@/app/actions/airport-data'
+
+// Helper function to detect if a string is a valid airport code
+const isAirportCode = (str: string): boolean => {
+  // IATA codes are 3 letters
+  const isIATA = /^[A-Z]{3}$/i.test(str)
+  // ICAO codes are 4 letters
+  const isICAO = /^[A-Z]{4}$/i.test(str)
+  return isIATA || isICAO
+}
+
+// Helper function to convert IATA to ICAO code
+const iataToIcao = (iata: string): string => {
+  // For US airports, add 'K' prefix
+  if (iata.length === 3) {
+    return `K${iata}`
+  }
+  return iata
+}
 
 interface AirportDetailsProps {
   airports: Airport[]
@@ -60,31 +79,95 @@ export default function AirportDetails({
 
   // Handle search query input
   const handleSearchChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setSearchQuery(e.target.value)
+    const query = e.target.value.trim()
+    setSearchQuery(query)
     
-    // Mock search functionality (placeholder for API implementation)
-    if (e.target.value.trim() === '') {
+    if (query === '') {
       setSearchResults([])
-    } else {
-      // Simple mock filtering - this will be replaced with API call later
-      const filtered = airports.filter(airport => 
-        airport.name.toLowerCase().includes(e.target.value.toLowerCase()) ||
-        airport.city.toLowerCase().includes(e.target.value.toLowerCase()) ||
-        airport.iata_code.toLowerCase().includes(e.target.value.toLowerCase())
-      ).slice(0, 5) // Limit to 5 results for dropdown
-      
-      setSearchResults(filtered)
+      return
     }
+
+    // Check if the query is an airport code
+    if (isAirportCode(query)) {
+      const code = query.toUpperCase()
+      const filtered = airports.filter(airport => 
+        airport.iata_code === code || 
+        airport.icao_code === code
+      )
+      setSearchResults(filtered)
+      return
+    }
+
+    // If not an airport code, search by name, city, or IATA code
+    const filtered = airports.filter(airport => 
+      airport.name.toLowerCase().includes(query.toLowerCase()) ||
+      airport.city.toLowerCase().includes(query.toLowerCase()) ||
+      airport.iata_code.toLowerCase().includes(query.toLowerCase())
+    ).slice(0, 5) // Limit to 5 results for dropdown
+    
+    setSearchResults(filtered)
   }
 
   // Handle search form submission
-  const handleSearchSubmit = (e: React.FormEvent) => {
+  const handleSearchSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     
-    // Mock search selection - select first result if available
+    const query = searchQuery.trim()
+    
+    // If the query is an airport code, try to find an exact match
+    if (isAirportCode(query)) {
+      const code = query.toUpperCase()
+      const exactMatch = airports.find(airport => 
+        airport.iata_code === code || 
+        airport.icao_code === code
+      )
+
+      if (exactMatch) {
+        handleAirportSelect(exactMatch)
+        setSearchQuery('')
+        setSearchResults([])
+        return
+      }
+
+      // If no match found in our list, try to fetch from external API
+      try {
+        // Convert IATA to ICAO if needed
+        const icaoCode = code.length === 3 ? iataToIcao(code) : code
+        const externalAirport = await getAirportDetails(icaoCode)
+        
+        if (externalAirport) {
+          // Create an Airport object from the external data
+          const newAirport: Airport = {
+            icao_code: externalAirport.code_icao || icaoCode,
+            iata_code: externalAirport.code_iata || code,
+            name: externalAirport.name,
+            city: externalAirport.city,
+            country_code: externalAirport.country_code,
+            lat: externalAirport.latitude,
+            lon: externalAirport.longitude,
+            delay_status: {
+              category: 'Normal',
+              color: 'green',
+              delay_secs: 0
+            }
+          }
+          
+          handleAirportSelect(newAirport)
+          setSearchQuery('')
+          setSearchResults([])
+          return
+        }
+      } catch (error) {
+        console.error('Error fetching external airport:', error)
+        // Continue to show search results if available
+      }
+    }
+    
+    // Otherwise, select the first result if available
     if (searchResults.length > 0) {
       handleAirportSelect(searchResults[0])
-      setSearchResults([]) // Clear results after selection
+      setSearchQuery('')
+      setSearchResults([])
     }
   }
 

@@ -34,6 +34,7 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
     scheduled_departures: CompactFlightData[] | null;
     timestamp: number;
     noData?: boolean;
+    isExternal?: boolean;
   } | null>(null)
   const [isLoading, setIsLoading] = useState(false)
 
@@ -60,16 +61,19 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
             departures: airportData.departures || null,
             scheduled_arrivals: airportData.scheduled_arrivals || null,
             scheduled_departures: airportData.scheduled_departures || null,
-            timestamp 
+            timestamp,
+            isExternal: true // Mark as external airport
           })
         } else {
           setFlightData({ 
-            error, 
+            error: true, 
             arrivals: null,
             departures: null,
             scheduled_arrivals: null,
             scheduled_departures: null,
-            timestamp 
+            timestamp,
+            isExternal: true,
+            noData: true
           })
         }
       } catch (error) {
@@ -80,7 +84,9 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
           departures: null,
           scheduled_arrivals: null,
           scheduled_departures: null,
-          timestamp: Date.now() 
+          timestamp: Date.now(),
+          isExternal: true,
+          noData: true
         })
       } finally {
         setIsLoading(false)
@@ -98,8 +104,8 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
     )
   }
 
-  // Only show loading state if we have no data at all
-  if (isLoading && !flightData) {
+  // Show loading state for external airports
+  if (isLoading) {
     return (
       <div className={`${className}`}>
         <div className="overflow-x-auto border border-foreground">
@@ -130,6 +136,18 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
     return null
   }
 
+  // Show message for external airports with no data
+  if (flightData.isExternal && flightData.noData) {
+    return (
+      <div className={`${className}`}>
+        <div className="p-4 text-center">
+          <p className="text-muted-foreground">Flight data not available for this airport</p>
+          <p className="text-sm text-muted-foreground mt-2">We only track flight data for major airports</p>
+        </div>
+      </div>
+    )
+  }
+
   const { arrivals, departures, scheduled_arrivals, scheduled_departures, timestamp } = flightData
 
   const renderFlightGroup = (flights: CompactFlightData[] | null, title: string) => {
@@ -152,11 +170,11 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
                 <span className="flex items-center gap-1">
                   {flight.origin.icao === icaoCode ? (
                     <>
-                      <span>to {flight.dest.icao}</span>
+                      <span>to {flight.dest.iata}</span>
                     </>
                   ) : (
                     <>
-                      <span>from {flight.origin.icao}</span>
+                      <span>from {flight.origin.iata}</span>
                     </>
                   )}
                 </span>
