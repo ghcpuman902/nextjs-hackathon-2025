@@ -1,26 +1,39 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { type FlightData } from '../actions/airport-data'
-import { fetchAirportFlights } from '../lib/flight-client'
+import type { CompactFlightData } from '@/app/lib/flight-data-transform'
+import { getFlightData } from '../lib/client-flight-cache'
+import { PlaneTakeoff, CircleCheck, CircleX, Clock } from 'lucide-react'
 
-// Define the actual API response structure
-interface ApiResponse {
-  flights: FlightData[];
-  links: {
-    next?: string;
-  };
-  num_pages: number;
+// Helper function to format time in local timezone
+const formatLocalTime = (dateStr: string | undefined, timezone: string) => {
+  if (!dateStr) {
+    console.debug('Time is N/A: dateStr is undefined or null', { dateStr, timezone })
+    return 'N/A'
+  }
+  try {
+    const date = new Date(dateStr)
+    return date.toLocaleTimeString('en-US', {
+      hour: '2-digit',
+      minute: '2-digit',
+      timeZone: timezone,
+      hour12: false
+    })
+  } catch (error) {
+    console.debug('Time is N/A: Error formatting time', { error, dateStr, timezone })
+    return 'N/A'
+  }
 }
-
-// Cache for flight data
-const flightDataCache = new Map<string, Promise<[boolean, ApiResponse | null, number]>>()
 
 export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: string | null, className?: string }) {
   const [flightData, setFlightData] = useState<{
     error: boolean;
-    flights: ApiResponse | null;
+    arrivals: CompactFlightData[] | null;
+    departures: CompactFlightData[] | null;
+    scheduled_arrivals: CompactFlightData[] | null;
+    scheduled_departures: CompactFlightData[] | null;
     timestamp: number;
+    noData?: boolean;
   } | null>(null)
   const [isLoading, setIsLoading] = useState(false)
 
@@ -28,65 +41,76 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
     if (!icaoCode) return
 
     const fetchData = async () => {
-      setIsLoading(true)
-      
+      // Only set loading if we have no data
+      if (!flightData) {
+        setIsLoading(true)
+      }
+
       try {
-        // Check if we have valid cached data
-        if (flightDataCache.has(icaoCode)) {
-          const [error, flights, timestamp] = await flightDataCache.get(icaoCode)!
-          console.log('From cache:', { error, flights, timestamp })
-          
-          // Only use cache if it has valid flight data
-          if (!error && flights && flights.flights && flights.flights.length > 0) {
-            setFlightData({ error, flights, timestamp })
-            setIsLoading(false)
-            return
-          }
+        // Get flight data from cache or fetch if not available
+        const [error, data, timestamp] = await getFlightData(icaoCode)
+
+        // Get all flight groups
+        const airportData = data?.[`airport:${icaoCode}:data`]
+
+        if (!error && airportData) {
+          setFlightData({ 
+            error, 
+            arrivals: airportData.arrivals || null,
+            departures: airportData.departures || null,
+            scheduled_arrivals: airportData.scheduled_arrivals || null,
+            scheduled_departures: airportData.scheduled_departures || null,
+            timestamp 
+          })
+        } else {
+          setFlightData({ 
+            error, 
+            arrivals: null,
+            departures: null,
+            scheduled_arrivals: null,
+            scheduled_departures: null,
+            timestamp 
+          })
         }
-        
-        // No valid cache, fetch new data
-        const result = await fetchAirportFlights(icaoCode)
-        const [error, flights, timestamp] = result as [boolean, ApiResponse | null, number]
-        console.log('Fetched new data:', { error, flights, timestamp })
-        
-        // Only cache if we have valid flight data
-        if (!error && flights && flights.flights && flights.flights.length > 0) {
-          flightDataCache.set(icaoCode, Promise.resolve([error, flights, timestamp]))
-        }
-        
-        setFlightData({ error, flights, timestamp })
       } catch (error) {
         console.error('Error fetching flight data:', error)
-        setFlightData({ error: true, flights: null, timestamp: Date.now() })
+        setFlightData({ 
+          error: true, 
+          arrivals: null,
+          departures: null,
+          scheduled_arrivals: null,
+          scheduled_departures: null,
+          timestamp: Date.now() 
+        })
       } finally {
         setIsLoading(false)
       }
     }
 
     fetchData()
-  }, [icaoCode])
+  }, [icaoCode]) // Remove flightData from dependencies to prevent infinite loop
 
   if (!icaoCode) {
     return (
-      <div className="p-4">
+      <div className={`${className}`}>
         <p className="text-center text-muted-foreground">Select an airport to view flight information</p>
       </div>
     )
   }
 
-  if (isLoading || !flightData) {
+  // Only show loading state if we have no data at all
+  if (isLoading && !flightData) {
     return (
-      <div className="p-4">
-        <h4 className="font-medium mb-2">Flights</h4>
+      <div className={`${className}`}>
         <div className="overflow-x-auto border border-foreground">
           <div className="flex flex-col max-h-[300px]">
-            <div className="flex justify-between bg-gray-50 px-6 py-3 text-xs font-medium text-gray-500 uppercase tracking-wider">
+            <div className="flex justify-between px-4 py-3 text-xs font-medium uppercase tracking-wider">
               <span>Flight</span>
               <span>Origin/Destination</span>
               <span>Time</span>
               <span>Status</span>
             </div>
-            <div className="bg-white divide-y divide-gray-200">
+            <div className="divide-y divide-muted">
               {[1, 2, 3, 4, 5].map((item) => (
                 <div key={item} className="flex justify-between px-6 py-4 whitespace-nowrap">
                   <span className="h-4 w-16 bg-gray-200 animate-pulse rounded"></span>
@@ -102,84 +126,70 @@ export default function AirportFlightInfo({ icaoCode, className }: { icaoCode: s
     )
   }
 
-  if (flightData.error || !flightData.flights) {
+  if (!flightData) {
+    return null
+  }
+
+  const { arrivals, departures, scheduled_arrivals, scheduled_departures, timestamp } = flightData
+
+  const renderFlightGroup = (flights: CompactFlightData[] | null, title: string) => {
+    if (!flights || flights.length === 0) return null
+
     return (
-      <div className="p-4">
-        <h4 className="font-medium mb-2">Flights</h4>
-        <div className="overflow-x-auto border border-foreground">
-          <div className="flex flex-col max-h-[300px]">
-            <div className="flex justify-between bg-gray-50 px-6 py-3 text-xs font-medium text-gray-500 uppercase tracking-wider">
-              <span>Flight</span>
-              <span>Origin/Destination</span>
-              <span>Time</span>
-              <span>Status</span>
-            </div>
-            <div className="bg-white divide-y divide-gray-200 p-4">
-              <div className="text-sm text-red-600">
-                Error loading flight data. Please try again.
+      <div className="mb-8">
+        <h3 className="text-lg font-semibold mb-4">{title}</h3>
+        <div className="overflow-x-auto border border-foreground overflow-y-auto scrollbar-thin scrollbar-thumb-muted scrollbar-track-transparent">
+          <div className="flex justify-between px-4 py-3 text-xs font-medium uppercase tracking-wider">
+            <span>Flight</span>
+            <span>Origin/Dest</span>
+            <span>Time</span>
+            <span>Status</span>
+          </div>
+          <div className="divide-y divide-muted">
+            {flights.map((flight) => (
+              <div key={flight.id} className="flex justify-between px-4 py-4 whitespace-nowrap">
+                <span>{flight.icao}</span>
+                <span className="flex items-center gap-1">
+                  {flight.origin.icao === icaoCode ? (
+                    <>
+                      <span>to {flight.dest.icao}</span>
+                    </>
+                  ) : (
+                    <>
+                      <span>from {flight.origin.icao}</span>
+                    </>
+                  )}
+                </span>
+                <span>
+                  {flight.scheduled && flight.rel?.out ? (
+                    formatLocalTime(
+                      new Date(new Date(flight.scheduled).getTime() + (flight.rel.out * 1000)).toISOString(),
+                      flight.origin.icao === icaoCode ? flight.origin.timezone : flight.dest.timezone
+                    )
+                  ) : 'N/A'}
+                </span>
+                <span className="flex items-center gap-1">
+                  {flight.status.prim === 'Arrived' && <CircleCheck className="w-4 h-4 text-green-500" />}
+                  {flight.status.prim === 'Landed' && <CircleCheck className="w-4 h-4 text-green-500" />}
+                  {flight.status.prim === 'On The Way' && <PlaneTakeoff className="w-4 h-4 text-blue-500" />}
+                  {flight.status.prim === 'Scheduled' && <Clock className="w-4 h-4 text-yellow-500" />}
+                  {flight.status.prim === 'Unknown' && <CircleX className="w-4 h-4 text-red-500" />}
+                </span>
               </div>
-            </div>
+            ))}
           </div>
         </div>
       </div>
     )
   }
 
-  // Format flight times for display
-  const formatTime = (timeString: string | null) => {
-    if (!timeString) return 'N/A'
-    const date = new Date(timeString)
-    return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-  }
-
-  const { flights, timestamp } = flightData
-  
-  // Debug data being rendered
-  console.log('Rendering flight data:', {
-    hasFlights: !!flights.flights,
-    flightsLength: flights.flights?.length
-  })
-
-  // Check if there are flights to display
-  const flightsList = flights.flights || []
-  
   return (
-    <div className={`p-4 ${className}`}>
-        
-        {/* Flights Section */}
-        <div>
-          <h4 className="font-medium mb-2">Flights</h4>
-          {flightsList.length > 0 ? (
-            <div className="overflow-x-auto border border-foreground">
-              <div className="flex flex-col max-h-[300px] overflow-y-auto">
-                <div className="flex justify-between bg-gray-50 px-6 py-3 text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  <span>Flight</span>
-                  <span>Origin/Destination</span>
-                  <span>Time</span>
-                  <span>Status</span>
-                </div>
-                <div className="bg-white divide-y divide-gray-200">
-                  {flightsList.slice(0, 10).map((flight: FlightData) => (
-                    <div key={flight.fa_flight_id || String(Math.random())} className="flex justify-between px-6 py-4 whitespace-nowrap">
-                      <span>{flight.ident_iata || flight.ident || flight.flight_number || 'N/A'}</span>
-                      <span>
-                        {flight.origin?.city || flight.origin?.code || 
-                         flight.destination?.city || flight.destination?.code || 'N/A'}
-                      </span>
-                      <span>
-                        {formatTime(flight.scheduled_on || flight.scheduled_off)}
-                      </span>
-                      <span>{flight.status || 'N/A'}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ) : (
-            <p className="text-sm text-muted-foreground">No flight data available</p>
-          )}
-        </div>
-      
+    <div className={`${className}`}>
+      {renderFlightGroup(arrivals, 'Arrivals')}
+      {renderFlightGroup(departures, 'Departures')}
+      {renderFlightGroup(scheduled_arrivals, 'Scheduled Arrivals')}
+      {renderFlightGroup(scheduled_departures, 'Scheduled Departures')}
+
       <div className="mt-4 text-xs text-muted-foreground text-right">
         Last updated: {new Date(timestamp).toLocaleString()}
       </div>

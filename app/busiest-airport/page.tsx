@@ -11,7 +11,7 @@ export default function BusiestAirportPage() {
     const firstAirportIcao = Object.keys(airports)[0]
     
     return (
-        <div className="w-full min-h-screen border border-foreground border-b-0">
+        <>
             {/* <div className="text-base lg:text-2xl font-black mb-4 tracking-wide">World&apos;s Busiest Routes</div> */}
             <Suspense fallback={
                 <div className="flex items-center justify-center w-full h-screen">
@@ -24,6 +24,6 @@ export default function BusiestAirportPage() {
                     initialAirportIcao={firstAirportIcao}
                 />
             </Suspense>
-        </div>
+        </>
     )
 }

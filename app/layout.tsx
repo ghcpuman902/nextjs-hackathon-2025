@@ -36,8 +36,10 @@ export default function RootLayout({
         className={`${fontSans.variable} ${fontMono.variable} font-sans antialiased`}
       >
         <Providers>
-          {children}
-          <Footer />
+          <div className="h-full lg:h-screen w-full grid grid-rows-[1fr_2lh] relative">
+            <main className="h-auto w-full border border-foreground border-b-0">{children}</main>
+            <Footer />
+          </div>
         </Providers>
       </body>
     </html>

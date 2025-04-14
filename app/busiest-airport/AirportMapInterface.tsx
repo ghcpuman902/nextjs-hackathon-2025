@@ -56,6 +56,7 @@ export default function AirportMapInterface({
         }
         const data = await response.json()
         setUserLocation(data)
+        console.log('User location:', data)
       } catch (err) {
         console.error('Error fetching location:', err)
       }
@@ -105,18 +106,17 @@ export default function AirportMapInterface({
   }
 
   return (
-    <div className="flex flex-col lg:flex-row h-screen">
+    <div className="flex flex-col lg:flex-row h-full">
       <div className="flex-1 w-full h-full relative p-4 border-b lg:border-b-0 lg:border-r border-foreground flex items-center justify-center">
         <WorldMap
           airports={airports}
           selectedAirport={selectedAirport}
           onAirportSelect={handleAirportSelect}
-          className="w-full h-full"
+          className="w-full h-[500px] lg:h-full"
           userLocation={userLocation || undefined}
         />
       </div>
-      <div className="lg:w-[400px] h-full flex flex-col">
-        <div className="flex flex-col h-full">
+      <div className="w-full lg:w-[400px] h-full flex flex-col">
           <AirportDetails
             airports={airports}
             selectedAirport={selectedAirport}
@@ -146,12 +146,13 @@ export default function AirportMapInterface({
               </div>
             </div>
           </div>}>
+          <div className="relative h-full overflow-y-auto">
             <AirportFlightInfo
               icaoCode={selectedAirport?.icao_code || null}
-              className="flex-1 overflow-y-auto"
+              className="lg:absolute lg:inset-0 p-4 h-full"
             />
+          </div>
           </Suspense>
-        </div>
       </div>
     </div>
   )

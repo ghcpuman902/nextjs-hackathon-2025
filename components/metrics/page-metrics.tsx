@@ -76,12 +76,16 @@ export const PageMetrics = () => {
     // Force LCP update on interaction
     const handleInteraction = () => {
       if (metrics.lcp === null) {
-        const lcpEntries = performance.getEntriesByType('largest-contentful-paint');
-        if (lcpEntries.length > 0) {
-          const lastLcp = lcpEntries[lcpEntries.length - 1] as PerformanceEntry;
-          metrics.lcp = lastLcp.startTime;
-          updateMetrics();
-        }
+        const observer = new PerformanceObserver((list) => {
+          const entries = list.getEntries();
+          if (entries.length > 0) {
+            const lastLcp = entries[entries.length - 1];
+            metrics.lcp = lastLcp.startTime;
+            updateMetrics();
+          }
+        });
+        
+        observer.observe({ entryTypes: ['largest-contentful-paint'] });
       }
     };
 

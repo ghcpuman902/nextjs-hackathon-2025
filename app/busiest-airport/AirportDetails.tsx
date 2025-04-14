@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react'
 import { Search } from 'lucide-react'
 import { Airport } from './types'
 import { Input } from '@/components/ui/input'
+import { prefetchFlightData } from '../lib/client-flight-cache'
 
 interface AirportDetailsProps {
   airports: Airport[]
@@ -23,7 +24,6 @@ export default function AirportDetails({
   const intervalRef = useRef<NodeJS.Timeout | null>(null)
   const [searchResults, setSearchResults] = useState<Airport[]>([])
 
-
   // Auto-cycling logic
   useEffect(() => {
     if (isAutoCycling && airports.length > 0) {
@@ -32,9 +32,14 @@ export default function AirportDetails({
           ? airports.findIndex(airport => airport.icao_code === selectedAirport.icao_code)
           : -1
         const nextIndex = (currentIndex + 1) % airports.length
-        onAirportSelect(airports[nextIndex])
-        setSearchQuery(airports[nextIndex].iata_code)
-      }, 10000) // Cycle every 10 seconds
+        const nextAirport = airports[nextIndex]
+        
+        // Prefetch flight data for the next airport
+        prefetchFlightData(nextAirport.icao_code)
+        
+        onAirportSelect(nextAirport)
+        setSearchQuery(nextAirport.iata_code)
+      }, 15000) // Cycle every 15 seconds
     }
 
     return () => {
@@ -47,6 +52,8 @@ export default function AirportDetails({
 
   // Handle manual airport selection (from map or search results)
   const handleAirportSelect = (airport: Airport) => {
+    // Prefetch flight data for the selected airport
+    prefetchFlightData(airport.icao_code)
     onAirportSelect(airport)
     setIsAutoCycling(false) // Stop auto-cycling when user selects manually
   }
@@ -133,23 +140,14 @@ export default function AirportDetails({
       {/* Selected Airport Details */}
       {selectedAirport ? (
         <div className="space-y-4">
-          <div className="flex items-center gap-2">
-            <div className={`w-3 h-3 rounded-full bg-${selectedAirport.delay_status.color}-500`} />
-            <h3 className="text-lg font-bold">{selectedAirport.name}</h3>
+          <div className="flex item-start">
+            {/* <div className={`w-3 h-3 rounded-full bg-${selectedAirport.delay_status.color}-500`} /> */}
+            <h3 className="text-6xl font-bold font-mono">{selectedAirport.iata_code}</h3>
           </div>
           
           <div className="grid grid-cols-2 gap-2 text-sm">
-            <div className="space-y-1">
-              <p className="text-muted-foreground">City</p>
-              <p>{selectedAirport.city}</p>
-            </div>
-            <div className="space-y-1">
-              <p className="text-muted-foreground">Country</p>
-              <p>{selectedAirport.country_code}</p>
-            </div>
-            <div className="space-y-1">
-              <p className="text-muted-foreground">IATA Code</p>
-              <p>{selectedAirport.iata_code}</p>
+            <div className="space-y-1 col-span-2">
+              <p>{selectedAirport.name}, {selectedAirport.city}, {selectedAirport.country_code}</p>
             </div>
             <div className="space-y-1">
               <p className="text-muted-foreground">ICAO Code</p>

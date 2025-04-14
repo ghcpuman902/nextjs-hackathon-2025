@@ -2,14 +2,61 @@
  * Client-side utility for fetching airport flight data from our API
  */
 
-import type { AirportFlights } from '../actions/airport-data'
+import type { CompactFlightData } from '@/app/lib/flight-data-transform'
 
 /**
  * Response type from our API endpoint
  */
 export type ApiFlightResponse = {
   timestamp: number
-  data: AirportFlights
+  data: {
+    [key: string]: {
+      arrivals: CompactFlightData[];
+      departures: CompactFlightData[];
+      scheduled_arrivals: CompactFlightData[];
+      scheduled_departures: CompactFlightData[];
+      links: {
+        next?: string;
+      };
+      num_pages: number;
+    } | null;
+  }
+}
+
+export interface FlightData {
+  id: string;
+  icao: string;
+  iata: string;
+  op_icao: string;
+  op_iata: string;
+  reg: string;
+  origin: {
+    icao: string;
+    gate?: string;
+    term?: string;
+  };
+  dest: {
+    icao: string;
+    gate?: string;
+    term?: string;
+  };
+  status: {
+    prim: string;
+    sec?: string;
+  };
+  type: string;
+  acft: string;
+  delay?: {
+    out: number;
+    in: number;
+  };
+  rel?: {
+    out?: number;
+    off?: number;
+    on?: number;
+    in?: number;
+  };
+  abn: boolean;
 }
 
 /**
@@ -36,7 +83,7 @@ function getBaseUrl(): string {
  */
 export async function fetchAirportFlights(
   icaoCode: string
-): Promise<[boolean, AirportFlights | null, number]> {
+): Promise<[boolean, ApiFlightResponse['data'] | null, number]> {
   try {
     // Get the base URL
     const baseUrl = getBaseUrl()

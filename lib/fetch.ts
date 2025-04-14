@@ -1,14 +1,14 @@
 /**
  * Utility function to fetch data from FlightAware API
  */
-import mockData from "./mock-data.json"
+import mockData from "./mock-data-aircraft.json"
 async function returnMockDataWithDelay<T>(): Promise<T> {
   await new Promise((resolve) => setTimeout(resolve, 1000))
   return mockData as T
 }
 
 export async function fetchFromFlightAware<T>(endpoint: string): Promise<T> {
-  const useMockData = true
+  const useMockData = false
 
   if (useMockData) {
     return returnMockDataWithDelay<T>()
@@ -34,8 +34,9 @@ export async function fetchFromFlightAware<T>(endpoint: string): Promise<T> {
     throw new Error(`API request failed with status ${response.status}`)
   }
 
-  console.log("response ok, snapshot of returned data:", JSON.stringify(await response.json(), null, 2).slice(0, 100))
-  return response.json()
+  const responseData = await response.json()
+  console.log("response ok, snapshot of returned data:", JSON.stringify(responseData, null, 2).slice(0, 100))
+  return responseData
 }
 
 /**

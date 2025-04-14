@@ -22186,5 +22186,5589 @@
       "num_pages": 1
     },
     "timestamp": 1744387608319
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "flights": [
+        {
+          "ident": "RYR3003",
+          "ident_icao": "RYR3003",
+          "ident_iata": "FR3003",
+          "actual_runway_off": "15",
+          "actual_runway_on": null,
+          "fa_flight_id": "RYR3003-1743400644-airline-358p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "3003",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR30PD",
+          "inbound_fa_flight_id": "RYR3002-1743400644-airline-357p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "LIRA",
+            "code_icao": "LIRA",
+            "code_iata": "CIA",
+            "code_lid": null,
+            "timezone": "Europe/Rome",
+            "name": "Ciampino (Giovan Battista Pastine)",
+            "city": "Rome",
+            "airport_info_url": "/airports/LIRA"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": 900,
+          "arrival_delay": 660,
+          "filed_ete": 7200,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-02T16:15:00Z",
+          "estimated_out": "2025-04-02T16:35:00Z",
+          "actual_out": "2025-04-02T16:30:00Z",
+          "scheduled_off": "2025-04-02T16:25:00Z",
+          "estimated_off": "2025-04-02T16:46:12Z",
+          "actual_off": "2025-04-02T16:46:12Z",
+          "scheduled_on": "2025-04-02T18:25:00Z",
+          "estimated_on": "2025-04-02T18:56:00Z",
+          "actual_on": null,
+          "scheduled_in": "2025-04-02T18:55:00Z",
+          "estimated_in": "2025-04-02T19:06:00Z",
+          "actual_in": null,
+          "progress_percent": 84,
+          "status": "On The Way! / Delayed",
+          "aircraft_type": "B738",
+          "route_distance": 908,
+          "filed_airspeed": 339,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "B4",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR3002",
+          "ident_icao": "RYR3002",
+          "ident_iata": "FR3002",
+          "actual_runway_off": "04",
+          "actual_runway_on": "15",
+          "fa_flight_id": "RYR3002-1743400644-airline-357p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "3002",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR13UL",
+          "inbound_fa_flight_id": "RYR7381-1743402154-airline-1399p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "destination": {
+            "code": "LIRA",
+            "code_icao": "LIRA",
+            "code_iata": "CIA",
+            "code_lid": null,
+            "timezone": "Europe/Rome",
+            "name": "Ciampino (Giovan Battista Pastine)",
+            "city": "Rome",
+            "airport_info_url": "/airports/LIRA"
+          },
+          "departure_delay": 540,
+          "arrival_delay": 840,
+          "filed_ete": 7500,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-02T13:25:00Z",
+          "estimated_out": "2025-04-02T13:25:00Z",
+          "actual_out": "2025-04-02T13:34:00Z",
+          "scheduled_off": "2025-04-02T13:35:00Z",
+          "estimated_off": "2025-04-02T13:48:33Z",
+          "actual_off": "2025-04-02T13:48:33Z",
+          "scheduled_on": "2025-04-02T15:40:00Z",
+          "estimated_on": "2025-04-02T15:57:00Z",
+          "actual_on": "2025-04-02T15:57:00Z",
+          "scheduled_in": "2025-04-02T15:50:00Z",
+          "estimated_in": "2025-04-02T16:07:00Z",
+          "actual_in": "2025-04-02T16:04:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 908,
+          "filed_airspeed": 379,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": "4",
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "86",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR7381",
+          "ident_icao": "RYR7381",
+          "ident_iata": "FR7381",
+          "actual_runway_off": "04R",
+          "actual_runway_on": "04",
+          "fa_flight_id": "RYR7381-1743402154-airline-1399p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "7381",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR39AB",
+          "inbound_fa_flight_id": "RYR7382-1743402154-airline-1400p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EKCH",
+            "code_icao": "EKCH",
+            "code_iata": "CPH",
+            "code_lid": null,
+            "timezone": "Europe/Copenhagen",
+            "name": "Copenhagen",
+            "city": "Copenhagen",
+            "airport_info_url": "/airports/EKCH"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": 0,
+          "arrival_delay": -60,
+          "filed_ete": 5700,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-02T11:05:00Z",
+          "estimated_out": "2025-04-02T11:05:00Z",
+          "actual_out": "2025-04-02T11:05:00Z",
+          "scheduled_off": "2025-04-02T11:15:00Z",
+          "estimated_off": "2025-04-02T11:31:40Z",
+          "actual_off": "2025-04-02T11:31:40Z",
+          "scheduled_on": "2025-04-02T12:50:00Z",
+          "estimated_on": "2025-04-02T12:55:37Z",
+          "actual_on": "2025-04-02T12:55:37Z",
+          "scheduled_in": "2025-04-02T13:00:00Z",
+          "estimated_in": "2025-04-02T13:05:00Z",
+          "actual_in": "2025-04-02T12:59:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 569,
+          "filed_airspeed": 313,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": null,
+          "gate_destination": null,
+          "terminal_origin": "2",
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR7382",
+          "ident_icao": "RYR7382",
+          "ident_iata": "FR7382",
+          "actual_runway_off": "04",
+          "actual_runway_on": "04L",
+          "fa_flight_id": "RYR7382-1743402154-airline-1400p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "7382",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR4VW",
+          "inbound_fa_flight_id": "RYR2484-1743315431-airline-1506p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "destination": {
+            "code": "EKCH",
+            "code_icao": "EKCH",
+            "code_iata": "CPH",
+            "code_lid": null,
+            "timezone": "Europe/Copenhagen",
+            "name": "Copenhagen",
+            "city": "Copenhagen",
+            "airport_info_url": "/airports/EKCH"
+          },
+          "departure_delay": -480,
+          "arrival_delay": -300,
+          "filed_ete": 5100,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-02T08:55:00Z",
+          "estimated_out": "2025-04-02T08:55:00Z",
+          "actual_out": "2025-04-02T08:47:00Z",
+          "scheduled_off": "2025-04-02T09:05:00Z",
+          "estimated_off": "2025-04-02T09:01:13Z",
+          "actual_off": "2025-04-02T09:01:13Z",
+          "scheduled_on": "2025-04-02T10:30:00Z",
+          "estimated_on": "2025-04-02T10:29:47Z",
+          "actual_on": "2025-04-02T10:29:47Z",
+          "scheduled_in": "2025-04-02T10:40:00Z",
+          "estimated_in": "2025-04-02T10:39:00Z",
+          "actual_in": "2025-04-02T10:35:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 569,
+          "filed_airspeed": 349,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "55",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": "3",
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR2484",
+          "ident_icao": "RYR2484",
+          "ident_iata": "FR2484",
+          "actual_runway_off": "25",
+          "actual_runway_on": "04",
+          "fa_flight_id": "RYR2484-1743315431-airline-1506p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "2484",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR1JC",
+          "inbound_fa_flight_id": null,
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "LRCL",
+            "code_icao": "LRCL",
+            "code_iata": "CLJ",
+            "code_lid": null,
+            "timezone": "Europe/Bucharest",
+            "name": "Cluj-Napoca Int'l (Someşeni)",
+            "city": "Someşeni",
+            "airport_info_url": "/airports/LRCL"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": 4920,
+          "arrival_delay": 4380,
+          "filed_ete": 4200,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-01T18:50:00Z",
+          "estimated_out": "2025-04-01T20:15:00Z",
+          "actual_out": "2025-04-01T20:12:00Z",
+          "scheduled_off": "2025-04-01T19:00:00Z",
+          "estimated_off": "2025-04-01T20:31:26Z",
+          "actual_off": "2025-04-01T20:31:26Z",
+          "scheduled_on": "2025-04-01T20:10:00Z",
+          "estimated_on": "2025-04-01T22:53:24Z",
+          "actual_on": "2025-04-01T22:53:24Z",
+          "scheduled_in": "2025-04-01T21:45:00Z",
+          "estimated_in": "2025-04-01T22:55:00Z",
+          "actual_in": "2025-04-01T22:58:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Delayed",
+          "aircraft_type": "B738",
+          "route_distance": 1109,
+          "filed_airspeed": 373,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "B3",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR2485",
+          "ident_icao": "RYR2485",
+          "ident_iata": "FR2485",
+          "actual_runway_off": "04",
+          "actual_runway_on": "25",
+          "fa_flight_id": "RYR2485-1743315431-airline-1507p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "2485",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR533D",
+          "inbound_fa_flight_id": "RYR2613-1743315431-airline-1564p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "destination": {
+            "code": "LRCL",
+            "code_icao": "LRCL",
+            "code_iata": "CLJ",
+            "code_lid": null,
+            "timezone": "Europe/Bucharest",
+            "name": "Cluj-Napoca Int'l (Someşeni)",
+            "city": "Someşeni",
+            "airport_info_url": "/airports/LRCL"
+          },
+          "departure_delay": 5100,
+          "arrival_delay": 5280,
+          "filed_ete": 9900,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-01T15:30:00Z",
+          "estimated_out": "2025-04-01T16:30:00Z",
+          "actual_out": "2025-04-01T16:55:00Z",
+          "scheduled_off": "2025-04-01T15:40:00Z",
+          "estimated_off": "2025-04-01T17:05:22Z",
+          "actual_off": "2025-04-01T17:05:22Z",
+          "scheduled_on": "2025-04-01T18:25:00Z",
+          "estimated_on": "2025-04-01T19:42:29Z",
+          "actual_on": "2025-04-01T19:42:29Z",
+          "scheduled_in": "2025-04-01T18:20:00Z",
+          "estimated_in": "2025-04-01T19:51:00Z",
+          "actual_in": "2025-04-01T19:48:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Delayed",
+          "aircraft_type": "B738",
+          "route_distance": 1109,
+          "filed_airspeed": 386,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "49",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR9083",
+          "ident_icao": "RYR9083",
+          "ident_iata": "FR9083",
+          "actual_runway_off": "31",
+          "actual_runway_on": "04",
+          "fa_flight_id": "RYR9083-1743315622-airline-5680p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "9083",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR92VN",
+          "inbound_fa_flight_id": "RYR9082-1743315622-airline-5679p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EPSC",
+            "code_icao": "EPSC",
+            "code_iata": "SZZ",
+            "code_lid": null,
+            "timezone": "Europe/Warsaw",
+            "name": "Szczecin",
+            "city": "Szczecin",
+            "airport_info_url": "/airports/EPSC"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": 1620,
+          "arrival_delay": 300,
+          "filed_ete": 5700,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-01T14:10:00Z",
+          "estimated_out": "2025-04-01T14:10:00Z",
+          "actual_out": "2025-04-01T14:37:00Z",
+          "scheduled_off": "2025-04-01T14:20:00Z",
+          "estimated_off": "2025-04-01T14:44:16Z",
+          "actual_off": "2025-04-01T14:44:16Z",
+          "scheduled_on": "2025-04-01T15:55:00Z",
+          "estimated_on": "2025-04-01T16:06:55Z",
+          "actual_on": "2025-04-01T16:06:55Z",
+          "scheduled_in": "2025-04-01T16:05:00Z",
+          "estimated_in": "2025-04-01T16:16:00Z",
+          "actual_in": "2025-04-01T16:10:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 624,
+          "filed_airspeed": 343,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "1",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR9082",
+          "ident_icao": "RYR9082",
+          "ident_iata": "FR9082",
+          "actual_runway_off": "04",
+          "actual_runway_on": "31",
+          "fa_flight_id": "RYR9082-1743315622-airline-5679p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "9082",
+          "registration": "EI-DPJ",
+          "atc_ident": null,
+          "inbound_fa_flight_id": "RYR2613-1743315431-airline-1564p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "destination": {
+            "code": "EPSC",
+            "code_icao": "EPSC",
+            "code_iata": "SZZ",
+            "code_lid": null,
+            "timezone": "Europe/Warsaw",
+            "name": "Szczecin",
+            "city": "Szczecin",
+            "airport_info_url": "/airports/EPSC"
+          },
+          "departure_delay": 0,
+          "arrival_delay": 840,
+          "filed_ete": 5100,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-01T12:00:00Z",
+          "estimated_out": "2025-04-01T12:00:00Z",
+          "actual_out": "2025-04-01T12:00:00Z",
+          "scheduled_off": "2025-04-01T12:10:00Z",
+          "estimated_off": "2025-04-01T12:21:17Z",
+          "actual_off": "2025-04-01T12:21:17Z",
+          "scheduled_on": "2025-04-01T13:35:00Z",
+          "estimated_on": "2025-04-01T13:55:58Z",
+          "actual_on": "2025-04-01T13:55:58Z",
+          "scheduled_in": "2025-04-01T13:45:00Z",
+          "estimated_in": "2025-04-01T14:05:00Z",
+          "actual_in": "2025-04-01T13:59:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 624,
+          "filed_airspeed": 383,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "86",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR2613",
+          "ident_icao": "RYR2613",
+          "ident_iata": "FR2613",
+          "actual_runway_off": "29",
+          "actual_runway_on": "04",
+          "fa_flight_id": "RYR2613-1743315431-airline-1564p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "2613",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR1RQ",
+          "inbound_fa_flight_id": "RYR2612-1743315431-airline-1563p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "LEXJ",
+            "code_icao": "LEXJ",
+            "code_iata": "SDR",
+            "code_lid": null,
+            "timezone": "Europe/Madrid",
+            "name": "Santander",
+            "city": "Santander / Cantabria",
+            "airport_info_url": "/airports/LEXJ"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": -240,
+          "arrival_delay": -60,
+          "filed_ete": 5400,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-01T09:45:00Z",
+          "estimated_out": "2025-04-01T09:45:00Z",
+          "actual_out": "2025-04-01T09:41:00Z",
+          "scheduled_off": "2025-04-01T09:55:00Z",
+          "estimated_off": "2025-04-01T09:47:45Z",
+          "actual_off": "2025-04-01T09:47:45Z",
+          "scheduled_on": "2025-04-01T11:25:00Z",
+          "estimated_on": "2025-04-01T11:28:52Z",
+          "actual_on": "2025-04-01T11:28:52Z",
+          "scheduled_in": "2025-04-01T11:35:00Z",
+          "estimated_in": "2025-04-01T11:39:00Z",
+          "actual_in": "2025-04-01T11:34:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 615,
+          "filed_airspeed": 357,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "6",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR2612",
+          "ident_icao": "RYR2612",
+          "ident_iata": "FR2612",
+          "actual_runway_off": "04",
+          "actual_runway_on": "29",
+          "fa_flight_id": "RYR2612-1743315431-airline-1563p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "2612",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR31ZH",
+          "inbound_fa_flight_id": "RYR2353-1743232799-airline-766p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "destination": {
+            "code": "LEXJ",
+            "code_icao": "LEXJ",
+            "code_iata": "SDR",
+            "code_lid": null,
+            "timezone": "Europe/Madrid",
+            "name": "Santander",
+            "city": "Santander / Cantabria",
+            "airport_info_url": "/airports/LEXJ"
+          },
+          "departure_delay": -180,
+          "arrival_delay": -720,
+          "filed_ete": 6000,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-04-01T07:10:00Z",
+          "estimated_out": "2025-04-01T07:10:00Z",
+          "actual_out": "2025-04-01T07:07:00Z",
+          "scheduled_off": "2025-04-01T07:20:00Z",
+          "estimated_off": "2025-04-01T07:22:34Z",
+          "actual_off": "2025-04-01T07:22:34Z",
+          "scheduled_on": "2025-04-01T09:00:00Z",
+          "estimated_on": "2025-04-01T08:56:07Z",
+          "actual_on": "2025-04-01T08:56:07Z",
+          "scheduled_in": "2025-04-01T09:10:00Z",
+          "estimated_in": "2025-04-01T09:05:00Z",
+          "actual_in": "2025-04-01T08:58:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 615,
+          "filed_airspeed": 321,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "52",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR2353",
+          "ident_icao": "RYR2353",
+          "ident_iata": "FR2353",
+          "actual_runway_off": "32R",
+          "actual_runway_on": "04",
+          "fa_flight_id": "RYR2353-1743232799-airline-766p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "2353",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR463",
+          "inbound_fa_flight_id": "RYR2352-1743232799-airline-765p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EDDK",
+            "code_icao": "EDDK",
+            "code_iata": "CGN",
+            "code_lid": null,
+            "timezone": "Europe/Berlin",
+            "name": "Cologne Bonn",
+            "city": "Cologne/Bonn",
+            "airport_info_url": "/airports/EDDK"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": 1020,
+          "arrival_delay": 840,
+          "filed_ete": 2400,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-03-31T20:35:00Z",
+          "estimated_out": "2025-03-31T20:55:00Z",
+          "actual_out": "2025-03-31T20:52:00Z",
+          "scheduled_off": "2025-03-31T20:45:00Z",
+          "estimated_off": "2025-03-31T21:07:42Z",
+          "actual_off": "2025-03-31T21:07:42Z",
+          "scheduled_on": "2025-03-31T21:25:00Z",
+          "estimated_on": "2025-03-31T22:03:11Z",
+          "actual_on": "2025-03-31T22:03:11Z",
+          "scheduled_in": "2025-03-31T21:55:00Z",
+          "estimated_in": "2025-03-31T22:12:00Z",
+          "actual_in": "2025-03-31T22:09:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 306,
+          "filed_airspeed": 266,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "D40",
+          "gate_destination": null,
+          "terminal_origin": "1",
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR2352",
+          "ident_icao": "RYR2352",
+          "ident_iata": "FR2352",
+          "actual_runway_off": "04",
+          "actual_runway_on": "32R",
+          "fa_flight_id": "RYR2352-1743232799-airline-765p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "2352",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR36HU",
+          "inbound_fa_flight_id": "RYR9045-1743228545-airline-1479p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "destination": {
+            "code": "EDDK",
+            "code_icao": "EDDK",
+            "code_iata": "CGN",
+            "code_lid": null,
+            "timezone": "Europe/Berlin",
+            "name": "Cologne Bonn",
+            "city": "Cologne/Bonn",
+            "airport_info_url": "/airports/EDDK"
+          },
+          "departure_delay": 360,
+          "arrival_delay": 660,
+          "filed_ete": 3600,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-03-31T18:50:00Z",
+          "estimated_out": "2025-03-31T18:50:00Z",
+          "actual_out": "2025-03-31T18:56:00Z",
+          "scheduled_off": "2025-03-31T19:00:00Z",
+          "estimated_off": "2025-03-31T19:20:08Z",
+          "actual_off": "2025-03-31T19:20:08Z",
+          "scheduled_on": "2025-03-31T20:00:00Z",
+          "estimated_on": "2025-03-31T20:15:53Z",
+          "actual_on": "2025-03-31T20:15:53Z",
+          "scheduled_in": "2025-03-31T20:10:00Z",
+          "estimated_in": "2025-03-31T20:25:00Z",
+          "actual_in": "2025-03-31T20:21:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 306,
+          "filed_airspeed": 266,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": "D",
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "52",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": "2",
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR9045",
+          "ident_icao": "RYR9045",
+          "ident_iata": "FR9045",
+          "actual_runway_off": "25L",
+          "actual_runway_on": "04",
+          "fa_flight_id": "RYR9045-1743228545-airline-1479p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "9045",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR26KU",
+          "inbound_fa_flight_id": "RYR9044-1743228545-airline-1478p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "LEBL",
+            "code_icao": "LEBL",
+            "code_iata": "BCN",
+            "code_lid": null,
+            "timezone": "Europe/Madrid",
+            "name": "Barcelona Int'l",
+            "city": "Barcelona",
+            "airport_info_url": "/airports/LEBL"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": 300,
+          "arrival_delay": 120,
+          "filed_ete": 7500,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-03-31T16:00:00Z",
+          "estimated_out": "2025-03-31T16:00:00Z",
+          "actual_out": "2025-03-31T16:05:00Z",
+          "scheduled_off": "2025-03-31T16:10:00Z",
+          "estimated_off": "2025-03-31T16:24:29Z",
+          "actual_off": "2025-03-31T16:24:29Z",
+          "scheduled_on": "2025-03-31T18:15:00Z",
+          "estimated_on": "2025-03-31T18:21:55Z",
+          "actual_on": "2025-03-31T18:21:55Z",
+          "scheduled_in": "2025-03-31T18:25:00Z",
+          "estimated_in": "2025-03-31T18:31:00Z",
+          "actual_in": "2025-03-31T18:27:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 737,
+          "filed_airspeed": 308,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "W44",
+          "gate_destination": null,
+          "terminal_origin": "2",
+          "terminal_destination": null,
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR9044",
+          "ident_icao": "RYR9044",
+          "ident_iata": "FR9044",
+          "actual_runway_off": "04",
+          "actual_runway_on": "25R",
+          "fa_flight_id": "RYR9044-1743228545-airline-1478p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "9044",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR39AA",
+          "inbound_fa_flight_id": "RYR2673-1743232799-airline-907p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "destination": {
+            "code": "LEBL",
+            "code_icao": "LEBL",
+            "code_iata": "BCN",
+            "code_lid": null,
+            "timezone": "Europe/Madrid",
+            "name": "Barcelona Int'l",
+            "city": "Barcelona",
+            "airport_info_url": "/airports/LEBL"
+          },
+          "departure_delay": -300,
+          "arrival_delay": -360,
+          "filed_ete": 6600,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-03-31T13:15:00Z",
+          "estimated_out": "2025-03-31T13:15:00Z",
+          "actual_out": "2025-03-31T13:10:00Z",
+          "scheduled_off": "2025-03-31T13:25:00Z",
+          "estimated_off": "2025-03-31T13:31:32Z",
+          "actual_off": "2025-03-31T13:31:32Z",
+          "scheduled_on": "2025-03-31T15:15:00Z",
+          "estimated_on": "2025-03-31T15:16:40Z",
+          "actual_on": "2025-03-31T15:16:40Z",
+          "scheduled_in": "2025-03-31T15:25:00Z",
+          "estimated_in": "2025-03-31T15:26:00Z",
+          "actual_in": "2025-03-31T15:19:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Gate Arrival",
+          "aircraft_type": "B738",
+          "route_distance": 737,
+          "filed_airspeed": 350,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "58",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": "2",
+          "type": "Airline"
+        },
+        {
+          "ident": "RYR2673",
+          "ident_icao": "RYR2673",
+          "ident_iata": "FR2673",
+          "actual_runway_off": "33",
+          "actual_runway_on": "04",
+          "fa_flight_id": "RYR2673-1743232799-airline-907p",
+          "operator": "RYR",
+          "operator_icao": "RYR",
+          "operator_iata": "FR",
+          "flight_number": "2673",
+          "registration": "EI-DPJ",
+          "atc_ident": "RYR212P",
+          "inbound_fa_flight_id": "RYR8472-1743230454-schedule-24p",
+          "codeshares": [],
+          "codeshares_iata": [],
+          "blocked": false,
+          "diverted": false,
+          "cancelled": false,
+          "position_only": false,
+          "origin": {
+            "code": "LIRA",
+            "code_icao": "LIRA",
+            "code_iata": "CIA",
+            "code_lid": null,
+            "timezone": "Europe/Rome",
+            "name": "Ciampino (Giovan Battista Pastine)",
+            "city": "Rome",
+            "airport_info_url": "/airports/LIRA"
+          },
+          "destination": {
+            "code": "EGSS",
+            "code_icao": "EGSS",
+            "code_iata": "STN",
+            "code_lid": null,
+            "timezone": "Europe/London",
+            "name": "London Stansted",
+            "city": "London",
+            "airport_info_url": "/airports/EGSS"
+          },
+          "departure_delay": 3360,
+          "arrival_delay": 3660,
+          "filed_ete": 9960,
+          "foresight_predictions_available": true,
+          "scheduled_out": "2025-03-31T08:35:00Z",
+          "estimated_out": "2025-03-31T09:10:00Z",
+          "actual_out": "2025-03-31T09:31:00Z",
+          "scheduled_off": "2025-03-31T08:45:00Z",
+          "estimated_off": "2025-03-31T09:43:24Z",
+          "actual_off": "2025-03-31T09:43:24Z",
+          "scheduled_on": "2025-03-31T11:31:00Z",
+          "estimated_on": "2025-03-31T12:12:09Z",
+          "actual_on": "2025-03-31T12:12:09Z",
+          "scheduled_in": "2025-03-31T11:15:00Z",
+          "estimated_in": "2025-03-31T12:21:00Z",
+          "actual_in": "2025-03-31T12:16:00Z",
+          "progress_percent": 100,
+          "status": "Arrived / Delayed",
+          "aircraft_type": "B738",
+          "route_distance": 908,
+          "filed_airspeed": 339,
+          "filed_altitude": null,
+          "route": null,
+          "baggage_claim": null,
+          "seats_cabin_business": null,
+          "seats_cabin_coach": null,
+          "seats_cabin_first": null,
+          "gate_origin": "B",
+          "gate_destination": null,
+          "terminal_origin": null,
+          "terminal_destination": null,
+          "type": "Airline"
+        }
+      ],
+      "links": {
+        "next": "/flights/EI-DPJ?ident_type=registration&cursor=39b34da77cdba55"
+      },
+      "num_pages": 1
+    },
+    "timestamp": 1744639426775
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": null,
+          "category": "none",
+          "color": "green",
+          "delay_secs": 0,
+          "reasons": []
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744643517653
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2400,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1560,
+              "reason": "departure delays an average of 26 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2400,
+              "reason": "arrival delays for airborne aircraft an average of 40 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KPBI",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2100,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2100,
+              "reason": "inbound flights delayed at their origin an average of 35 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1980,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1980,
+              "reason": "departure delays an average of 33 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "VILK",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "runway",
+          "color": "yellow",
+          "delay_secs": 1380,
+          "reasons": [
+            {
+              "category": "runway",
+              "color": "yellow",
+              "delay_secs": 1380,
+              "reason": "departure delays of 16 minutes to 30 minutes (and increasing) due to runway in use"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744658793683
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 3900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "departure delays an average of 32 minutes"
+            },
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 3900,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 5 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "arrival delays for airborne aircraft an average of 32 minutes (and increasing)"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1800,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1800,
+              "reason": "arrival delays for airborne aircraft an average of 30 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "VOBL",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1500,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1500,
+              "reason": "arrival delays for airborne aircraft an average of 25 minutes (and increasing)"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744659985030
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4260,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4260,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        },
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 3780,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 3780,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 3 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2100,
+              "reason": "arrival delays for airborne aircraft an average of 35 minutes (and increasing)"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1800,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1800,
+              "reason": "arrival delays for airborne aircraft an average of 30 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1800,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1800,
+              "reason": "arrival delays for airborne aircraft an average of 30 minutes (and decreasing)"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744663315396
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4140,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4140,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 9 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2340,
+              "reason": "arrival delays for airborne aircraft an average of 39 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2940,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2940,
+              "reason": "departure delays an average of 49 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1920,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "inbound flights delayed at their origin an average of 32 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1680,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1680,
+              "reason": "departure delays an average of 28 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "green",
+          "delay_secs": 900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "green",
+              "delay_secs": 900,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744666733596
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4140,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4140,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 9 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2340,
+              "reason": "arrival delays for airborne aircraft an average of 39 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2940,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2940,
+              "reason": "departure delays an average of 49 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1920,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "inbound flights delayed at their origin an average of 32 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1680,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1680,
+              "reason": "departure delays an average of 28 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "green",
+          "delay_secs": 900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "green",
+              "delay_secs": 900,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744666733644
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4140,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4140,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 9 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2340,
+              "reason": "arrival delays for airborne aircraft an average of 39 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2940,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2940,
+              "reason": "departure delays an average of 49 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1920,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "inbound flights delayed at their origin an average of 32 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1680,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1680,
+              "reason": "departure delays an average of 28 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "green",
+          "delay_secs": 900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "green",
+              "delay_secs": 900,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744667915737
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4140,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4140,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 9 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2340,
+              "reason": "arrival delays for airborne aircraft an average of 39 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2940,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2940,
+              "reason": "departure delays an average of 49 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1920,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "inbound flights delayed at their origin an average of 32 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1680,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1680,
+              "reason": "departure delays an average of 28 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "green",
+          "delay_secs": 900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "green",
+              "delay_secs": 900,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744667915809
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4140,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4140,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 9 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2340,
+              "reason": "arrival delays for airborne aircraft an average of 39 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2940,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2940,
+              "reason": "departure delays an average of 49 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1920,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "inbound flights delayed at their origin an average of 32 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1680,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1680,
+              "reason": "departure delays an average of 28 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "green",
+          "delay_secs": 900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "green",
+              "delay_secs": 900,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744668854903
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4140,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4140,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 9 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2340,
+              "reason": "arrival delays for airborne aircraft an average of 39 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2940,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2940,
+              "reason": "departure delays an average of 49 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1920,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "inbound flights delayed at their origin an average of 32 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1680,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1680,
+              "reason": "departure delays an average of 28 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "green",
+          "delay_secs": 900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "green",
+              "delay_secs": 900,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744668854948
+  },
+  {
+    "icao_code": "RKPC",
+    "details": {
+      "airport_code": "RKPC",
+      "alternate_ident": "CJU",
+      "code_icao": "RKPC",
+      "code_iata": "CJU",
+      "code_lid": null,
+      "name": "Jeju Int'l",
+      "type": "Airport",
+      "elevation": 118,
+      "city": "Jeju",
+      "state": "",
+      "longitude": 126.493028,
+      "latitude": 33.511306,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Jeju_International_Airport",
+      "airport_flights_url": "/airports/RKPC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670332316
+  },
+  {
+    "icao_code": "RKSS",
+    "details": {
+      "airport_code": "RKSS",
+      "alternate_ident": "GMP",
+      "code_icao": "RKSS",
+      "code_iata": "GMP",
+      "code_lid": null,
+      "name": "Gimpo Int'l",
+      "type": "Airport",
+      "elevation": 58,
+      "city": "Seoul",
+      "state": "",
+      "longitude": 126.790586,
+      "latitude": 37.558311,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Gimpo_International_Airport",
+      "airport_flights_url": "/airports/RKSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670333892
+  },
+  {
+    "icao_code": "RJCC",
+    "details": {
+      "airport_code": "RJCC",
+      "alternate_ident": "CTS",
+      "code_icao": "RJCC",
+      "code_iata": "CTS",
+      "code_lid": null,
+      "name": "New Chitose",
+      "type": "Airport",
+      "elevation": 82,
+      "city": "Chitose",
+      "state": "Hokkaidō",
+      "longitude": 141.692283,
+      "latitude": 42.7752,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/New_Chitose_Airport",
+      "airport_flights_url": "/airports/RJCC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670335471
+  },
+  {
+    "icao_code": "RJTT",
+    "details": {
+      "airport_code": "RJTT",
+      "alternate_ident": "HND",
+      "code_icao": "RJTT",
+      "code_iata": "HND",
+      "code_lid": null,
+      "name": "Tokyo Int'l (Haneda)",
+      "type": "Airport",
+      "elevation": 35,
+      "city": "Ota",
+      "state": "Tokyo",
+      "longitude": 139.779694,
+      "latitude": 35.552258,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Haneda_Airport",
+      "airport_flights_url": "/airports/RJTT/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670337039
+  },
+  {
+    "icao_code": "RJFF",
+    "details": {
+      "airport_code": "RJFF",
+      "alternate_ident": "FUK",
+      "code_icao": "RJFF",
+      "code_iata": "FUK",
+      "code_lid": null,
+      "name": "Fukuoka",
+      "type": "Airport",
+      "elevation": 32,
+      "city": "Fukuoka",
+      "state": "Fukuoka",
+      "longitude": 130.450197,
+      "latitude": 33.586639,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Fukuoka_Airport",
+      "airport_flights_url": "/airports/RJFF/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670374223
+  },
+  {
+    "icao_code": "VVNB",
+    "details": {
+      "airport_code": "VVNB",
+      "alternate_ident": "HAN",
+      "code_icao": "VVNB",
+      "code_iata": "HAN",
+      "code_lid": null,
+      "name": "Noi Bai Int'l",
+      "type": "Airport",
+      "elevation": 39,
+      "city": "Hanoi",
+      "state": "",
+      "longitude": 105.805556,
+      "latitude": 21.221667,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport",
+      "airport_flights_url": "/airports/VVNB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670375817
+  },
+  {
+    "icao_code": "VVTS",
+    "details": {
+      "airport_code": "VVTS",
+      "alternate_ident": "SGN",
+      "code_icao": "VVTS",
+      "code_iata": "SGN",
+      "code_lid": null,
+      "name": "Tan Son Nhat Int'l",
+      "type": "Airport",
+      "elevation": 33,
+      "city": "Ho Chi Minh City",
+      "state": "",
+      "longitude": 106.651856,
+      "latitude": 10.818797,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Tan_Son_Nhat_International_Airport",
+      "airport_flights_url": "/airports/VVTS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670377384
+  },
+  {
+    "icao_code": "YSSY",
+    "details": {
+      "airport_code": "YSSY",
+      "alternate_ident": "SYD",
+      "code_icao": "YSSY",
+      "code_iata": "SYD",
+      "code_lid": null,
+      "name": "Sydney",
+      "type": "Airport",
+      "elevation": 21,
+      "city": "Sydney",
+      "state": "New South Wales",
+      "longitude": 151.177222,
+      "latitude": -33.946111,
+      "timezone": "Australia/Sydney",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Sydney_Airport",
+      "airport_flights_url": "/airports/YSSY/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670378946
+  },
+  {
+    "icao_code": "YMML",
+    "details": {
+      "airport_code": "YMML",
+      "alternate_ident": "MEL",
+      "code_icao": "YMML",
+      "code_iata": "MEL",
+      "code_lid": null,
+      "name": "Melbourne Tullamarine",
+      "type": "Airport",
+      "elevation": 434,
+      "city": "Melbourne",
+      "state": "Victoria",
+      "longitude": 144.843333,
+      "latitude": -37.673333,
+      "timezone": "Australia/Melbourne",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Melbourne_Airport",
+      "airport_flights_url": "/airports/YMML/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670958139
+  },
+  {
+    "icao_code": "OEJN",
+    "details": {
+      "airport_code": "OEJN",
+      "alternate_ident": "JED",
+      "code_icao": "OEJN",
+      "code_iata": "JED",
+      "code_lid": null,
+      "name": "King Abdulaziz Int'l",
+      "type": "Airport",
+      "elevation": 48,
+      "city": "Jeddah",
+      "state": "",
+      "longitude": 39.156536,
+      "latitude": 21.679564,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport",
+      "airport_flights_url": "/airports/OEJN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670959705
+  },
+  {
+    "icao_code": "OERK",
+    "details": {
+      "airport_code": "OERK",
+      "alternate_ident": "RUH",
+      "code_icao": "OERK",
+      "code_iata": "RUH",
+      "code_lid": null,
+      "name": "King Khalid Int'l",
+      "type": "Airport",
+      "elevation": 2049,
+      "city": "Riyadh",
+      "state": "",
+      "longitude": 46.698776,
+      "latitude": 24.95764,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Khalid_International_Airport",
+      "airport_flights_url": "/airports/OERK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670961270
+  },
+  {
+    "icao_code": "ROAH",
+    "details": {
+      "airport_code": "ROAH",
+      "alternate_ident": "OKA",
+      "code_icao": "ROAH",
+      "code_iata": "OKA",
+      "code_lid": null,
+      "name": "Naha",
+      "type": "Airport",
+      "elevation": 12,
+      "city": "Naha",
+      "state": "Okinawa",
+      "longitude": 127.639136,
+      "latitude": 26.19466,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Naha_Airport",
+      "airport_flights_url": "/airports/ROAH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670962846
+  },
+  {
+    "icao_code": "VABB",
+    "details": {
+      "airport_code": "VABB",
+      "alternate_ident": "BOM",
+      "code_icao": "VABB",
+      "code_iata": "BOM",
+      "code_lid": null,
+      "name": "Chatrapati Shivaji Int'l",
+      "type": "Airport",
+      "elevation": 37,
+      "city": "Mumbai",
+      "state": "",
+      "longitude": 72.867919,
+      "latitude": 19.088686,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_International_Airport",
+      "airport_flights_url": "/airports/VABB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671091867
+  },
+  {
+    "icao_code": "VIDP",
+    "details": {
+      "airport_code": "VIDP",
+      "alternate_ident": "DEL",
+      "code_icao": "VIDP",
+      "code_iata": "DEL",
+      "code_lid": null,
+      "name": "Indira Gandhi Int'l",
+      "type": "Airport",
+      "elevation": 777,
+      "city": "New Delhi",
+      "state": "",
+      "longitude": 77.103088,
+      "latitude": 28.5665,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "airport_flights_url": "/airports/VIDP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671093443
+  },
+  {
+    "icao_code": "ZBAA",
+    "details": {
+      "airport_code": "ZBAA",
+      "alternate_ident": "PEK",
+      "code_icao": "ZBAA",
+      "code_iata": "PEK",
+      "code_lid": null,
+      "name": "Beijing Capital Int'l",
+      "type": "Airport",
+      "elevation": 116,
+      "city": "Beijing",
+      "state": "",
+      "longitude": 116.584556,
+      "latitude": 40.080111,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Beijing_Capital_International_Airport",
+      "airport_flights_url": "/airports/ZBAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671095020
+  },
+  {
+    "icao_code": "ZGGG",
+    "details": {
+      "airport_code": "ZGGG",
+      "alternate_ident": "CAN",
+      "code_icao": "ZGGG",
+      "code_iata": "CAN",
+      "code_lid": null,
+      "name": "Guangzhou Baiyun Int'l",
+      "type": "Airport",
+      "elevation": 50,
+      "city": "Guangzhou",
+      "state": "Guangdong",
+      "longitude": 113.298786,
+      "latitude": 23.392436,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Guangzhou_Baiyun_International_Airport",
+      "airport_flights_url": "/airports/ZGGG/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671096586
+  },
+  {
+    "icao_code": "VHHH",
+    "details": {
+      "airport_code": "VHHH",
+      "alternate_ident": "HKG",
+      "code_icao": "VHHH",
+      "code_iata": "HKG",
+      "code_lid": null,
+      "name": "Hong Kong Int'l",
+      "type": "Airport",
+      "elevation": 28,
+      "city": "Hong Kong",
+      "state": "",
+      "longitude": 113.914603,
+      "latitude": 22.308919,
+      "timezone": "Asia/Hong_Kong",
+      "country_code": "HK",
+      "wiki_url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport",
+      "airport_flights_url": "/airports/VHHH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672124760
+  },
+  {
+    "icao_code": "RCTP",
+    "details": {
+      "airport_code": "RCTP",
+      "alternate_ident": "TPE",
+      "code_icao": "RCTP",
+      "code_iata": "TPE",
+      "code_lid": null,
+      "name": "Taiwan Taoyuan Int'l",
+      "type": "Airport",
+      "elevation": 107,
+      "city": "Taipei",
+      "state": "",
+      "longitude": 121.232822,
+      "latitude": 25.077731,
+      "timezone": "Asia/Taipei",
+      "country_code": "TW",
+      "wiki_url": "https://en.wikipedia.org/wiki/Taiwan_Taoyuan_International_Airport",
+      "airport_flights_url": "/airports/RCTP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672127347
+  },
+  {
+    "icao_code": "HECA",
+    "details": {
+      "airport_code": "HECA",
+      "alternate_ident": "CAI",
+      "code_icao": "HECA",
+      "code_iata": "CAI",
+      "code_lid": null,
+      "name": "Cairo Int'l",
+      "type": "Airport",
+      "elevation": 382,
+      "city": "Cairo",
+      "state": "",
+      "longitude": 31.405556,
+      "latitude": 30.121944,
+      "timezone": "Africa/Cairo",
+      "country_code": "EG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cairo_International_Airport",
+      "airport_flights_url": "/airports/HECA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672129930
+  },
+  {
+    "icao_code": "OMDB",
+    "details": {
+      "airport_code": "OMDB",
+      "alternate_ident": "DXB",
+      "code_icao": "OMDB",
+      "code_iata": "DXB",
+      "code_lid": null,
+      "name": "Dubai Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Dubai",
+      "state": "",
+      "longitude": 55.364278,
+      "latitude": 25.254997,
+      "timezone": "Asia/Dubai",
+      "country_code": "AE",
+      "wiki_url": "https://en.wikipedia.org/wiki/Dubai_International_Airport",
+      "airport_flights_url": "/airports/OMDB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672132514
+  },
+  {
+    "icao_code": "RJAA",
+    "details": {
+      "airport_code": "RJAA",
+      "alternate_ident": "NRT",
+      "code_icao": "RJAA",
+      "code_iata": "NRT",
+      "code_lid": null,
+      "name": "Narita Int'l",
+      "type": "Airport",
+      "elevation": 141,
+      "city": "Tokyo (Narita)",
+      "state": "",
+      "longitude": 140.386389,
+      "latitude": 35.764722,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Narita_International_Airport",
+      "airport_flights_url": "/airports/RJAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672135096
+  },
+  {
+    "icao_code": "RJBB",
+    "details": {
+      "airport_code": "RJBB",
+      "alternate_ident": "KIX",
+      "code_icao": "RJBB",
+      "code_iata": "KIX",
+      "code_lid": null,
+      "name": "Kansai Int'l",
+      "type": "Airport",
+      "elevation": 26,
+      "city": "Izumisano",
+      "state": "Osaka",
+      "longitude": 135.244072,
+      "latitude": 34.427306,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+      "airport_flights_url": "/airports/RJBB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672137677
+  },
+  {
+    "icao_code": "WMKK",
+    "details": {
+      "airport_code": "WMKK",
+      "alternate_ident": "KUL",
+      "code_icao": "WMKK",
+      "code_iata": "KUL",
+      "code_lid": null,
+      "name": "Kuala Lumpur Int'l",
+      "type": "Airport",
+      "elevation": 70,
+      "city": "Sepang",
+      "state": "Selangor",
+      "longitude": 101.698056,
+      "latitude": 2.743333,
+      "timezone": "Asia/Kuala_Lumpur",
+      "country_code": "MY",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+      "airport_flights_url": "/airports/WMKK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672140247
+  },
+  {
+    "icao_code": "WSSS",
+    "details": {
+      "airport_code": "WSSS",
+      "alternate_ident": "SIN",
+      "code_icao": "WSSS",
+      "code_iata": "SIN",
+      "code_lid": null,
+      "name": "Singapore Changi",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Singapore",
+      "state": "",
+      "longitude": 103.987458,
+      "latitude": 1.355717,
+      "timezone": "Asia/Singapore",
+      "country_code": "SG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Singapore_Changi_Airport",
+      "airport_flights_url": "/airports/WSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672142827
+  },
+  {
+    "icao_code": "LTFM",
+    "details": {
+      "airport_code": "LTFM",
+      "alternate_ident": "IST",
+      "code_icao": "LTFM",
+      "code_iata": "IST",
+      "code_lid": null,
+      "name": "Istanbul Airport",
+      "type": "Airport",
+      "elevation": 325,
+      "city": "Istanbul",
+      "state": "",
+      "longitude": 28.727778,
+      "latitude": 41.262222,
+      "timezone": "Europe/Istanbul",
+      "country_code": "TR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Istanbul_New_Airport",
+      "airport_flights_url": "/airports/LTFM/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672145399
+  },
+  {
+    "icao_code": "EGLL",
+    "details": {
+      "airport_code": "EGLL",
+      "alternate_ident": "LHR",
+      "code_icao": "EGLL",
+      "code_iata": "LHR",
+      "code_lid": null,
+      "name": "London Heathrow",
+      "type": "Airport",
+      "elevation": 83,
+      "city": "London",
+      "state": "England",
+      "longitude": -0.461389,
+      "latitude": 51.4775,
+      "timezone": "Europe/London",
+      "country_code": "GB",
+      "wiki_url": "https://en.wikipedia.org/wiki/London_Heathrow_Airport",
+      "airport_flights_url": "/airports/EGLL/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672147986
+  },
+  {
+    "icao_code": "VTBS",
+    "details": {
+      "airport_code": "VTBS",
+      "alternate_ident": "BKK",
+      "code_icao": "VTBS",
+      "code_iata": "BKK",
+      "code_lid": null,
+      "name": "Suvarnabhumi Bangkok Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Bangkok",
+      "state": "",
+      "longitude": 100.747283,
+      "latitude": 13.681108,
+      "timezone": "Asia/Bangkok",
+      "country_code": "TH",
+      "wiki_url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "airport_flights_url": "/airports/VTBS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672150559
+  },
+  {
+    "icao_code": "WIII",
+    "details": {
+      "airport_code": "WIII",
+      "alternate_ident": "CGK",
+      "code_icao": "WIII",
+      "code_iata": "CGK",
+      "code_lid": null,
+      "name": "Jakarta-Soekarno-Hatta Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Tangerang",
+      "state": "",
+      "longitude": 106.655897,
+      "latitude": -6.125567,
+      "timezone": "Asia/Jakarta",
+      "country_code": "ID",
+      "wiki_url": "https://en.wikipedia.org/wiki/Soekarno-Hatta_International_Airport",
+      "airport_flights_url": "/airports/WIII/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672153142
+  },
+  {
+    "icao_code": "KMCO",
+    "details": {
+      "airport_code": "KMCO",
+      "alternate_ident": "MCO",
+      "code_icao": "KMCO",
+      "code_iata": "MCO",
+      "code_lid": "MCO",
+      "name": "Orlando Intl",
+      "type": "Airport",
+      "elevation": 96,
+      "city": "Orlando",
+      "state": "FL",
+      "longitude": -81.309,
+      "latitude": 28.4293889,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/Orlando_International_Airport",
+      "airport_flights_url": "/airports/KMCO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672155711
+  },
+  {
+    "icao_code": "SKBO",
+    "details": {
+      "airport_code": "SKBO",
+      "alternate_ident": "BOG",
+      "code_icao": "SKBO",
+      "code_iata": "BOG",
+      "code_lid": null,
+      "name": "El Dorado Int'l",
+      "type": "Airport",
+      "elevation": 8361,
+      "city": "Bogota",
+      "state": "",
+      "longitude": -74.146947,
+      "latitude": 4.701594,
+      "timezone": "America/Bogota",
+      "country_code": "CO",
+      "wiki_url": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
+      "airport_flights_url": "/airports/SKBO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672158296
+  },
+  {
+    "icao_code": "MMUN",
+    "details": {
+      "airport_code": "MMUN",
+      "alternate_ident": "CUN",
+      "code_icao": "MMUN",
+      "code_iata": "CUN",
+      "code_lid": null,
+      "name": "Cancun Int'l",
+      "type": "Airport",
+      "elevation": 20,
+      "city": "Cancun",
+      "state": "Quintana Roo",
+      "longitude": -86.877083,
+      "latitude": 21.036528,
+      "timezone": "America/Cancun",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cancún_International_Airport",
+      "airport_flights_url": "/airports/MMUN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672160872
+  },
+  {
+    "icao_code": "MMMX",
+    "details": {
+      "airport_code": "MMMX",
+      "alternate_ident": "MEX",
+      "code_icao": "MMMX",
+      "code_iata": "MEX",
+      "code_lid": null,
+      "name": "Lic. Benito Juarez Int'l",
+      "type": "Airport",
+      "elevation": 7316,
+      "city": "Mexico City",
+      "state": "",
+      "longitude": -99.072097,
+      "latitude": 19.436303,
+      "timezone": "America/Mexico_City",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Benito_Juárez_International_Airport",
+      "airport_flights_url": "/airports/MMMX/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672163449
+  },
+  {
+    "icao_code": "ZSSS",
+    "details": {
+      "airport_code": "ZSSS",
+      "alternate_ident": "SHA",
+      "code_icao": "ZSSS",
+      "code_iata": "SHA",
+      "code_lid": null,
+      "name": "Shanghai Hongqiao Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Shanghai",
+      "state": "",
+      "longitude": 121.336319,
+      "latitude": 31.197875,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Shanghai_Hongqiao_International_Airport",
+      "airport_flights_url": "/airports/ZSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672166023
+  },
+  {
+    "icao_code": "RKSI",
+    "details": {
+      "airport_code": "RKSI",
+      "alternate_ident": "ICN",
+      "code_icao": "RKSI",
+      "code_iata": "ICN",
+      "code_lid": null,
+      "name": "Incheon Int'l",
+      "type": "Airport",
+      "elevation": 23,
+      "city": "Seoul (Incheon)",
+      "state": "",
+      "longitude": 126.44,
+      "latitude": 37.463333,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Incheon_International_Airport",
+      "airport_flights_url": "/airports/RKSI/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672168590
+  },
+  {
+    "icao_code": "KJFK",
+    "details": {
+      "airport_code": "KJFK",
+      "alternate_ident": "JFK",
+      "code_icao": "KJFK",
+      "code_iata": "JFK",
+      "code_lid": "JFK",
+      "name": "John F Kennedy Intl",
+      "type": "Airport",
+      "elevation": 13,
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.7786922,
+      "latitude": 40.6399281,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/John_F_Kennedy_International",
+      "airport_flights_url": "/airports/KJFK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672171172
+  },
+  {
+    "icao_code": "CYYZ",
+    "details": {
+      "airport_code": "CYYZ",
+      "alternate_ident": "YYZ",
+      "code_icao": "CYYZ",
+      "code_iata": "YYZ",
+      "code_lid": null,
+      "name": "Toronto Pearson Int'l",
+      "type": "Airport",
+      "elevation": 569,
+      "city": "Toronto",
+      "state": "Ontario",
+      "longitude": -79.630556,
+      "latitude": 43.677223,
+      "timezone": "America/Toronto",
+      "country_code": "CA",
+      "wiki_url": "https://en.wikipedia.org/wiki/Toronto_Pearson_International_Airport",
+      "airport_flights_url": "/airports/CYYZ/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672173744
+  },
+  {
+    "icao_code": "RKPC",
+    "details": {
+      "airport_code": "RKPC",
+      "alternate_ident": "CJU",
+      "code_icao": "RKPC",
+      "code_iata": "CJU",
+      "code_lid": null,
+      "name": "Jeju Int'l",
+      "type": "Airport",
+      "elevation": 118,
+      "city": "Jeju",
+      "state": "",
+      "longitude": 126.493028,
+      "latitude": 33.511306,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Jeju_International_Airport",
+      "airport_flights_url": "/airports/RKPC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670332316
+  },
+  {
+    "icao_code": "RKSS",
+    "details": {
+      "airport_code": "RKSS",
+      "alternate_ident": "GMP",
+      "code_icao": "RKSS",
+      "code_iata": "GMP",
+      "code_lid": null,
+      "name": "Gimpo Int'l",
+      "type": "Airport",
+      "elevation": 58,
+      "city": "Seoul",
+      "state": "",
+      "longitude": 126.790586,
+      "latitude": 37.558311,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Gimpo_International_Airport",
+      "airport_flights_url": "/airports/RKSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670333892
+  },
+  {
+    "icao_code": "RJCC",
+    "details": {
+      "airport_code": "RJCC",
+      "alternate_ident": "CTS",
+      "code_icao": "RJCC",
+      "code_iata": "CTS",
+      "code_lid": null,
+      "name": "New Chitose",
+      "type": "Airport",
+      "elevation": 82,
+      "city": "Chitose",
+      "state": "Hokkaidō",
+      "longitude": 141.692283,
+      "latitude": 42.7752,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/New_Chitose_Airport",
+      "airport_flights_url": "/airports/RJCC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670335471
+  },
+  {
+    "icao_code": "RJTT",
+    "details": {
+      "airport_code": "RJTT",
+      "alternate_ident": "HND",
+      "code_icao": "RJTT",
+      "code_iata": "HND",
+      "code_lid": null,
+      "name": "Tokyo Int'l (Haneda)",
+      "type": "Airport",
+      "elevation": 35,
+      "city": "Ota",
+      "state": "Tokyo",
+      "longitude": 139.779694,
+      "latitude": 35.552258,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Haneda_Airport",
+      "airport_flights_url": "/airports/RJTT/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670337039
+  },
+  {
+    "icao_code": "RJFF",
+    "details": {
+      "airport_code": "RJFF",
+      "alternate_ident": "FUK",
+      "code_icao": "RJFF",
+      "code_iata": "FUK",
+      "code_lid": null,
+      "name": "Fukuoka",
+      "type": "Airport",
+      "elevation": 32,
+      "city": "Fukuoka",
+      "state": "Fukuoka",
+      "longitude": 130.450197,
+      "latitude": 33.586639,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Fukuoka_Airport",
+      "airport_flights_url": "/airports/RJFF/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670374223
+  },
+  {
+    "icao_code": "VVNB",
+    "details": {
+      "airport_code": "VVNB",
+      "alternate_ident": "HAN",
+      "code_icao": "VVNB",
+      "code_iata": "HAN",
+      "code_lid": null,
+      "name": "Noi Bai Int'l",
+      "type": "Airport",
+      "elevation": 39,
+      "city": "Hanoi",
+      "state": "",
+      "longitude": 105.805556,
+      "latitude": 21.221667,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport",
+      "airport_flights_url": "/airports/VVNB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670375817
+  },
+  {
+    "icao_code": "VVTS",
+    "details": {
+      "airport_code": "VVTS",
+      "alternate_ident": "SGN",
+      "code_icao": "VVTS",
+      "code_iata": "SGN",
+      "code_lid": null,
+      "name": "Tan Son Nhat Int'l",
+      "type": "Airport",
+      "elevation": 33,
+      "city": "Ho Chi Minh City",
+      "state": "",
+      "longitude": 106.651856,
+      "latitude": 10.818797,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Tan_Son_Nhat_International_Airport",
+      "airport_flights_url": "/airports/VVTS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670377384
+  },
+  {
+    "icao_code": "YSSY",
+    "details": {
+      "airport_code": "YSSY",
+      "alternate_ident": "SYD",
+      "code_icao": "YSSY",
+      "code_iata": "SYD",
+      "code_lid": null,
+      "name": "Sydney",
+      "type": "Airport",
+      "elevation": 21,
+      "city": "Sydney",
+      "state": "New South Wales",
+      "longitude": 151.177222,
+      "latitude": -33.946111,
+      "timezone": "Australia/Sydney",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Sydney_Airport",
+      "airport_flights_url": "/airports/YSSY/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670378946
+  },
+  {
+    "icao_code": "YMML",
+    "details": {
+      "airport_code": "YMML",
+      "alternate_ident": "MEL",
+      "code_icao": "YMML",
+      "code_iata": "MEL",
+      "code_lid": null,
+      "name": "Melbourne Tullamarine",
+      "type": "Airport",
+      "elevation": 434,
+      "city": "Melbourne",
+      "state": "Victoria",
+      "longitude": 144.843333,
+      "latitude": -37.673333,
+      "timezone": "Australia/Melbourne",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Melbourne_Airport",
+      "airport_flights_url": "/airports/YMML/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670958139
+  },
+  {
+    "icao_code": "OEJN",
+    "details": {
+      "airport_code": "OEJN",
+      "alternate_ident": "JED",
+      "code_icao": "OEJN",
+      "code_iata": "JED",
+      "code_lid": null,
+      "name": "King Abdulaziz Int'l",
+      "type": "Airport",
+      "elevation": 48,
+      "city": "Jeddah",
+      "state": "",
+      "longitude": 39.156536,
+      "latitude": 21.679564,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport",
+      "airport_flights_url": "/airports/OEJN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670959705
+  },
+  {
+    "icao_code": "OERK",
+    "details": {
+      "airport_code": "OERK",
+      "alternate_ident": "RUH",
+      "code_icao": "OERK",
+      "code_iata": "RUH",
+      "code_lid": null,
+      "name": "King Khalid Int'l",
+      "type": "Airport",
+      "elevation": 2049,
+      "city": "Riyadh",
+      "state": "",
+      "longitude": 46.698776,
+      "latitude": 24.95764,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Khalid_International_Airport",
+      "airport_flights_url": "/airports/OERK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670961270
+  },
+  {
+    "icao_code": "ROAH",
+    "details": {
+      "airport_code": "ROAH",
+      "alternate_ident": "OKA",
+      "code_icao": "ROAH",
+      "code_iata": "OKA",
+      "code_lid": null,
+      "name": "Naha",
+      "type": "Airport",
+      "elevation": 12,
+      "city": "Naha",
+      "state": "Okinawa",
+      "longitude": 127.639136,
+      "latitude": 26.19466,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Naha_Airport",
+      "airport_flights_url": "/airports/ROAH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670962846
+  },
+  {
+    "icao_code": "VABB",
+    "details": {
+      "airport_code": "VABB",
+      "alternate_ident": "BOM",
+      "code_icao": "VABB",
+      "code_iata": "BOM",
+      "code_lid": null,
+      "name": "Chatrapati Shivaji Int'l",
+      "type": "Airport",
+      "elevation": 37,
+      "city": "Mumbai",
+      "state": "",
+      "longitude": 72.867919,
+      "latitude": 19.088686,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_International_Airport",
+      "airport_flights_url": "/airports/VABB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671091867
+  },
+  {
+    "icao_code": "VIDP",
+    "details": {
+      "airport_code": "VIDP",
+      "alternate_ident": "DEL",
+      "code_icao": "VIDP",
+      "code_iata": "DEL",
+      "code_lid": null,
+      "name": "Indira Gandhi Int'l",
+      "type": "Airport",
+      "elevation": 777,
+      "city": "New Delhi",
+      "state": "",
+      "longitude": 77.103088,
+      "latitude": 28.5665,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "airport_flights_url": "/airports/VIDP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671093443
+  },
+  {
+    "icao_code": "ZBAA",
+    "details": {
+      "airport_code": "ZBAA",
+      "alternate_ident": "PEK",
+      "code_icao": "ZBAA",
+      "code_iata": "PEK",
+      "code_lid": null,
+      "name": "Beijing Capital Int'l",
+      "type": "Airport",
+      "elevation": 116,
+      "city": "Beijing",
+      "state": "",
+      "longitude": 116.584556,
+      "latitude": 40.080111,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Beijing_Capital_International_Airport",
+      "airport_flights_url": "/airports/ZBAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671095020
+  },
+  {
+    "icao_code": "ZGGG",
+    "details": {
+      "airport_code": "ZGGG",
+      "alternate_ident": "CAN",
+      "code_icao": "ZGGG",
+      "code_iata": "CAN",
+      "code_lid": null,
+      "name": "Guangzhou Baiyun Int'l",
+      "type": "Airport",
+      "elevation": 50,
+      "city": "Guangzhou",
+      "state": "Guangdong",
+      "longitude": 113.298786,
+      "latitude": 23.392436,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Guangzhou_Baiyun_International_Airport",
+      "airport_flights_url": "/airports/ZGGG/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671096586
+  },
+  {
+    "icao_code": "VHHH",
+    "details": {
+      "airport_code": "VHHH",
+      "alternate_ident": "HKG",
+      "code_icao": "VHHH",
+      "code_iata": "HKG",
+      "code_lid": null,
+      "name": "Hong Kong Int'l",
+      "type": "Airport",
+      "elevation": 28,
+      "city": "Hong Kong",
+      "state": "",
+      "longitude": 113.914603,
+      "latitude": 22.308919,
+      "timezone": "Asia/Hong_Kong",
+      "country_code": "HK",
+      "wiki_url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport",
+      "airport_flights_url": "/airports/VHHH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672124760
+  },
+  {
+    "icao_code": "RCTP",
+    "details": {
+      "airport_code": "RCTP",
+      "alternate_ident": "TPE",
+      "code_icao": "RCTP",
+      "code_iata": "TPE",
+      "code_lid": null,
+      "name": "Taiwan Taoyuan Int'l",
+      "type": "Airport",
+      "elevation": 107,
+      "city": "Taipei",
+      "state": "",
+      "longitude": 121.232822,
+      "latitude": 25.077731,
+      "timezone": "Asia/Taipei",
+      "country_code": "TW",
+      "wiki_url": "https://en.wikipedia.org/wiki/Taiwan_Taoyuan_International_Airport",
+      "airport_flights_url": "/airports/RCTP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672127347
+  },
+  {
+    "icao_code": "HECA",
+    "details": {
+      "airport_code": "HECA",
+      "alternate_ident": "CAI",
+      "code_icao": "HECA",
+      "code_iata": "CAI",
+      "code_lid": null,
+      "name": "Cairo Int'l",
+      "type": "Airport",
+      "elevation": 382,
+      "city": "Cairo",
+      "state": "",
+      "longitude": 31.405556,
+      "latitude": 30.121944,
+      "timezone": "Africa/Cairo",
+      "country_code": "EG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cairo_International_Airport",
+      "airport_flights_url": "/airports/HECA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672129930
+  },
+  {
+    "icao_code": "OMDB",
+    "details": {
+      "airport_code": "OMDB",
+      "alternate_ident": "DXB",
+      "code_icao": "OMDB",
+      "code_iata": "DXB",
+      "code_lid": null,
+      "name": "Dubai Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Dubai",
+      "state": "",
+      "longitude": 55.364278,
+      "latitude": 25.254997,
+      "timezone": "Asia/Dubai",
+      "country_code": "AE",
+      "wiki_url": "https://en.wikipedia.org/wiki/Dubai_International_Airport",
+      "airport_flights_url": "/airports/OMDB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672132514
+  },
+  {
+    "icao_code": "RJAA",
+    "details": {
+      "airport_code": "RJAA",
+      "alternate_ident": "NRT",
+      "code_icao": "RJAA",
+      "code_iata": "NRT",
+      "code_lid": null,
+      "name": "Narita Int'l",
+      "type": "Airport",
+      "elevation": 141,
+      "city": "Tokyo (Narita)",
+      "state": "",
+      "longitude": 140.386389,
+      "latitude": 35.764722,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Narita_International_Airport",
+      "airport_flights_url": "/airports/RJAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672135096
+  },
+  {
+    "icao_code": "RJBB",
+    "details": {
+      "airport_code": "RJBB",
+      "alternate_ident": "KIX",
+      "code_icao": "RJBB",
+      "code_iata": "KIX",
+      "code_lid": null,
+      "name": "Kansai Int'l",
+      "type": "Airport",
+      "elevation": 26,
+      "city": "Izumisano",
+      "state": "Osaka",
+      "longitude": 135.244072,
+      "latitude": 34.427306,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+      "airport_flights_url": "/airports/RJBB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672137677
+  },
+  {
+    "icao_code": "WMKK",
+    "details": {
+      "airport_code": "WMKK",
+      "alternate_ident": "KUL",
+      "code_icao": "WMKK",
+      "code_iata": "KUL",
+      "code_lid": null,
+      "name": "Kuala Lumpur Int'l",
+      "type": "Airport",
+      "elevation": 70,
+      "city": "Sepang",
+      "state": "Selangor",
+      "longitude": 101.698056,
+      "latitude": 2.743333,
+      "timezone": "Asia/Kuala_Lumpur",
+      "country_code": "MY",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+      "airport_flights_url": "/airports/WMKK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672140247
+  },
+  {
+    "icao_code": "WSSS",
+    "details": {
+      "airport_code": "WSSS",
+      "alternate_ident": "SIN",
+      "code_icao": "WSSS",
+      "code_iata": "SIN",
+      "code_lid": null,
+      "name": "Singapore Changi",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Singapore",
+      "state": "",
+      "longitude": 103.987458,
+      "latitude": 1.355717,
+      "timezone": "Asia/Singapore",
+      "country_code": "SG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Singapore_Changi_Airport",
+      "airport_flights_url": "/airports/WSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672142827
+  },
+  {
+    "icao_code": "LTFM",
+    "details": {
+      "airport_code": "LTFM",
+      "alternate_ident": "IST",
+      "code_icao": "LTFM",
+      "code_iata": "IST",
+      "code_lid": null,
+      "name": "Istanbul Airport",
+      "type": "Airport",
+      "elevation": 325,
+      "city": "Istanbul",
+      "state": "",
+      "longitude": 28.727778,
+      "latitude": 41.262222,
+      "timezone": "Europe/Istanbul",
+      "country_code": "TR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Istanbul_New_Airport",
+      "airport_flights_url": "/airports/LTFM/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672145399
+  },
+  {
+    "icao_code": "EGLL",
+    "details": {
+      "airport_code": "EGLL",
+      "alternate_ident": "LHR",
+      "code_icao": "EGLL",
+      "code_iata": "LHR",
+      "code_lid": null,
+      "name": "London Heathrow",
+      "type": "Airport",
+      "elevation": 83,
+      "city": "London",
+      "state": "England",
+      "longitude": -0.461389,
+      "latitude": 51.4775,
+      "timezone": "Europe/London",
+      "country_code": "GB",
+      "wiki_url": "https://en.wikipedia.org/wiki/London_Heathrow_Airport",
+      "airport_flights_url": "/airports/EGLL/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672147986
+  },
+  {
+    "icao_code": "VTBS",
+    "details": {
+      "airport_code": "VTBS",
+      "alternate_ident": "BKK",
+      "code_icao": "VTBS",
+      "code_iata": "BKK",
+      "code_lid": null,
+      "name": "Suvarnabhumi Bangkok Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Bangkok",
+      "state": "",
+      "longitude": 100.747283,
+      "latitude": 13.681108,
+      "timezone": "Asia/Bangkok",
+      "country_code": "TH",
+      "wiki_url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "airport_flights_url": "/airports/VTBS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672150559
+  },
+  {
+    "icao_code": "WIII",
+    "details": {
+      "airport_code": "WIII",
+      "alternate_ident": "CGK",
+      "code_icao": "WIII",
+      "code_iata": "CGK",
+      "code_lid": null,
+      "name": "Jakarta-Soekarno-Hatta Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Tangerang",
+      "state": "",
+      "longitude": 106.655897,
+      "latitude": -6.125567,
+      "timezone": "Asia/Jakarta",
+      "country_code": "ID",
+      "wiki_url": "https://en.wikipedia.org/wiki/Soekarno-Hatta_International_Airport",
+      "airport_flights_url": "/airports/WIII/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672153142
+  },
+  {
+    "icao_code": "KMCO",
+    "details": {
+      "airport_code": "KMCO",
+      "alternate_ident": "MCO",
+      "code_icao": "KMCO",
+      "code_iata": "MCO",
+      "code_lid": "MCO",
+      "name": "Orlando Intl",
+      "type": "Airport",
+      "elevation": 96,
+      "city": "Orlando",
+      "state": "FL",
+      "longitude": -81.309,
+      "latitude": 28.4293889,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/Orlando_International_Airport",
+      "airport_flights_url": "/airports/KMCO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672155711
+  },
+  {
+    "icao_code": "SKBO",
+    "details": {
+      "airport_code": "SKBO",
+      "alternate_ident": "BOG",
+      "code_icao": "SKBO",
+      "code_iata": "BOG",
+      "code_lid": null,
+      "name": "El Dorado Int'l",
+      "type": "Airport",
+      "elevation": 8361,
+      "city": "Bogota",
+      "state": "",
+      "longitude": -74.146947,
+      "latitude": 4.701594,
+      "timezone": "America/Bogota",
+      "country_code": "CO",
+      "wiki_url": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
+      "airport_flights_url": "/airports/SKBO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672158296
+  },
+  {
+    "icao_code": "MMUN",
+    "details": {
+      "airport_code": "MMUN",
+      "alternate_ident": "CUN",
+      "code_icao": "MMUN",
+      "code_iata": "CUN",
+      "code_lid": null,
+      "name": "Cancun Int'l",
+      "type": "Airport",
+      "elevation": 20,
+      "city": "Cancun",
+      "state": "Quintana Roo",
+      "longitude": -86.877083,
+      "latitude": 21.036528,
+      "timezone": "America/Cancun",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cancún_International_Airport",
+      "airport_flights_url": "/airports/MMUN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672160872
+  },
+  {
+    "icao_code": "MMMX",
+    "details": {
+      "airport_code": "MMMX",
+      "alternate_ident": "MEX",
+      "code_icao": "MMMX",
+      "code_iata": "MEX",
+      "code_lid": null,
+      "name": "Lic. Benito Juarez Int'l",
+      "type": "Airport",
+      "elevation": 7316,
+      "city": "Mexico City",
+      "state": "",
+      "longitude": -99.072097,
+      "latitude": 19.436303,
+      "timezone": "America/Mexico_City",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Benito_Juárez_International_Airport",
+      "airport_flights_url": "/airports/MMMX/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672163449
+  },
+  {
+    "icao_code": "ZSSS",
+    "details": {
+      "airport_code": "ZSSS",
+      "alternate_ident": "SHA",
+      "code_icao": "ZSSS",
+      "code_iata": "SHA",
+      "code_lid": null,
+      "name": "Shanghai Hongqiao Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Shanghai",
+      "state": "",
+      "longitude": 121.336319,
+      "latitude": 31.197875,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Shanghai_Hongqiao_International_Airport",
+      "airport_flights_url": "/airports/ZSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672166023
+  },
+  {
+    "icao_code": "RKSI",
+    "details": {
+      "airport_code": "RKSI",
+      "alternate_ident": "ICN",
+      "code_icao": "RKSI",
+      "code_iata": "ICN",
+      "code_lid": null,
+      "name": "Incheon Int'l",
+      "type": "Airport",
+      "elevation": 23,
+      "city": "Seoul (Incheon)",
+      "state": "",
+      "longitude": 126.44,
+      "latitude": 37.463333,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Incheon_International_Airport",
+      "airport_flights_url": "/airports/RKSI/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672168590
+  },
+  {
+    "icao_code": "KJFK",
+    "details": {
+      "airport_code": "KJFK",
+      "alternate_ident": "JFK",
+      "code_icao": "KJFK",
+      "code_iata": "JFK",
+      "code_lid": "JFK",
+      "name": "John F Kennedy Intl",
+      "type": "Airport",
+      "elevation": 13,
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.7786922,
+      "latitude": 40.6399281,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/John_F_Kennedy_International",
+      "airport_flights_url": "/airports/KJFK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672171172
+  },
+  {
+    "icao_code": "CYYZ",
+    "details": {
+      "airport_code": "CYYZ",
+      "alternate_ident": "YYZ",
+      "code_icao": "CYYZ",
+      "code_iata": "YYZ",
+      "code_lid": null,
+      "name": "Toronto Pearson Int'l",
+      "type": "Airport",
+      "elevation": 569,
+      "city": "Toronto",
+      "state": "Ontario",
+      "longitude": -79.630556,
+      "latitude": 43.677223,
+      "timezone": "America/Toronto",
+      "country_code": "CA",
+      "wiki_url": "https://en.wikipedia.org/wiki/Toronto_Pearson_International_Airport",
+      "airport_flights_url": "/airports/CYYZ/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672173744
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "VIDP",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 4140,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 4140,
+              "reason": "arrival delays for airborne aircraft an average of 1 hours 9 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2340,
+              "reason": "arrival delays for airborne aircraft an average of 39 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2940,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2940,
+              "reason": "departure delays an average of 49 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1920,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1920,
+              "reason": "inbound flights delayed at their origin an average of 32 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LFMN",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1680,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1680,
+              "reason": "departure delays an average of 28 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KTEB",
+          "category": "other",
+          "color": "green",
+          "delay_secs": 900,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "green",
+              "delay_secs": 900,
+              "reason": "all inbound flights being held at their origin until Monday at 04:45PM EDT"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744672215611
+  },
+  {
+    "icao_code": "RKPC",
+    "details": {
+      "airport_code": "RKPC",
+      "alternate_ident": "CJU",
+      "code_icao": "RKPC",
+      "code_iata": "CJU",
+      "code_lid": null,
+      "name": "Jeju Int'l",
+      "type": "Airport",
+      "elevation": 118,
+      "city": "Jeju",
+      "state": "",
+      "longitude": 126.493028,
+      "latitude": 33.511306,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Jeju_International_Airport",
+      "airport_flights_url": "/airports/RKPC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670332316
+  },
+  {
+    "icao_code": "RKSS",
+    "details": {
+      "airport_code": "RKSS",
+      "alternate_ident": "GMP",
+      "code_icao": "RKSS",
+      "code_iata": "GMP",
+      "code_lid": null,
+      "name": "Gimpo Int'l",
+      "type": "Airport",
+      "elevation": 58,
+      "city": "Seoul",
+      "state": "",
+      "longitude": 126.790586,
+      "latitude": 37.558311,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Gimpo_International_Airport",
+      "airport_flights_url": "/airports/RKSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670333892
+  },
+  {
+    "icao_code": "RJCC",
+    "details": {
+      "airport_code": "RJCC",
+      "alternate_ident": "CTS",
+      "code_icao": "RJCC",
+      "code_iata": "CTS",
+      "code_lid": null,
+      "name": "New Chitose",
+      "type": "Airport",
+      "elevation": 82,
+      "city": "Chitose",
+      "state": "Hokkaidō",
+      "longitude": 141.692283,
+      "latitude": 42.7752,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/New_Chitose_Airport",
+      "airport_flights_url": "/airports/RJCC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670335471
+  },
+  {
+    "icao_code": "RJTT",
+    "details": {
+      "airport_code": "RJTT",
+      "alternate_ident": "HND",
+      "code_icao": "RJTT",
+      "code_iata": "HND",
+      "code_lid": null,
+      "name": "Tokyo Int'l (Haneda)",
+      "type": "Airport",
+      "elevation": 35,
+      "city": "Ota",
+      "state": "Tokyo",
+      "longitude": 139.779694,
+      "latitude": 35.552258,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Haneda_Airport",
+      "airport_flights_url": "/airports/RJTT/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670337039
+  },
+  {
+    "icao_code": "RJFF",
+    "details": {
+      "airport_code": "RJFF",
+      "alternate_ident": "FUK",
+      "code_icao": "RJFF",
+      "code_iata": "FUK",
+      "code_lid": null,
+      "name": "Fukuoka",
+      "type": "Airport",
+      "elevation": 32,
+      "city": "Fukuoka",
+      "state": "Fukuoka",
+      "longitude": 130.450197,
+      "latitude": 33.586639,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Fukuoka_Airport",
+      "airport_flights_url": "/airports/RJFF/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670374223
+  },
+  {
+    "icao_code": "VVNB",
+    "details": {
+      "airport_code": "VVNB",
+      "alternate_ident": "HAN",
+      "code_icao": "VVNB",
+      "code_iata": "HAN",
+      "code_lid": null,
+      "name": "Noi Bai Int'l",
+      "type": "Airport",
+      "elevation": 39,
+      "city": "Hanoi",
+      "state": "",
+      "longitude": 105.805556,
+      "latitude": 21.221667,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport",
+      "airport_flights_url": "/airports/VVNB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670375817
+  },
+  {
+    "icao_code": "VVTS",
+    "details": {
+      "airport_code": "VVTS",
+      "alternate_ident": "SGN",
+      "code_icao": "VVTS",
+      "code_iata": "SGN",
+      "code_lid": null,
+      "name": "Tan Son Nhat Int'l",
+      "type": "Airport",
+      "elevation": 33,
+      "city": "Ho Chi Minh City",
+      "state": "",
+      "longitude": 106.651856,
+      "latitude": 10.818797,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Tan_Son_Nhat_International_Airport",
+      "airport_flights_url": "/airports/VVTS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670377384
+  },
+  {
+    "icao_code": "YSSY",
+    "details": {
+      "airport_code": "YSSY",
+      "alternate_ident": "SYD",
+      "code_icao": "YSSY",
+      "code_iata": "SYD",
+      "code_lid": null,
+      "name": "Sydney",
+      "type": "Airport",
+      "elevation": 21,
+      "city": "Sydney",
+      "state": "New South Wales",
+      "longitude": 151.177222,
+      "latitude": -33.946111,
+      "timezone": "Australia/Sydney",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Sydney_Airport",
+      "airport_flights_url": "/airports/YSSY/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670378946
+  },
+  {
+    "icao_code": "YMML",
+    "details": {
+      "airport_code": "YMML",
+      "alternate_ident": "MEL",
+      "code_icao": "YMML",
+      "code_iata": "MEL",
+      "code_lid": null,
+      "name": "Melbourne Tullamarine",
+      "type": "Airport",
+      "elevation": 434,
+      "city": "Melbourne",
+      "state": "Victoria",
+      "longitude": 144.843333,
+      "latitude": -37.673333,
+      "timezone": "Australia/Melbourne",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Melbourne_Airport",
+      "airport_flights_url": "/airports/YMML/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670958139
+  },
+  {
+    "icao_code": "OEJN",
+    "details": {
+      "airport_code": "OEJN",
+      "alternate_ident": "JED",
+      "code_icao": "OEJN",
+      "code_iata": "JED",
+      "code_lid": null,
+      "name": "King Abdulaziz Int'l",
+      "type": "Airport",
+      "elevation": 48,
+      "city": "Jeddah",
+      "state": "",
+      "longitude": 39.156536,
+      "latitude": 21.679564,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport",
+      "airport_flights_url": "/airports/OEJN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670959705
+  },
+  {
+    "icao_code": "OERK",
+    "details": {
+      "airport_code": "OERK",
+      "alternate_ident": "RUH",
+      "code_icao": "OERK",
+      "code_iata": "RUH",
+      "code_lid": null,
+      "name": "King Khalid Int'l",
+      "type": "Airport",
+      "elevation": 2049,
+      "city": "Riyadh",
+      "state": "",
+      "longitude": 46.698776,
+      "latitude": 24.95764,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Khalid_International_Airport",
+      "airport_flights_url": "/airports/OERK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670961270
+  },
+  {
+    "icao_code": "ROAH",
+    "details": {
+      "airport_code": "ROAH",
+      "alternate_ident": "OKA",
+      "code_icao": "ROAH",
+      "code_iata": "OKA",
+      "code_lid": null,
+      "name": "Naha",
+      "type": "Airport",
+      "elevation": 12,
+      "city": "Naha",
+      "state": "Okinawa",
+      "longitude": 127.639136,
+      "latitude": 26.19466,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Naha_Airport",
+      "airport_flights_url": "/airports/ROAH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670962846
+  },
+  {
+    "icao_code": "VABB",
+    "details": {
+      "airport_code": "VABB",
+      "alternate_ident": "BOM",
+      "code_icao": "VABB",
+      "code_iata": "BOM",
+      "code_lid": null,
+      "name": "Chatrapati Shivaji Int'l",
+      "type": "Airport",
+      "elevation": 37,
+      "city": "Mumbai",
+      "state": "",
+      "longitude": 72.867919,
+      "latitude": 19.088686,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_International_Airport",
+      "airport_flights_url": "/airports/VABB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671091867
+  },
+  {
+    "icao_code": "VIDP",
+    "details": {
+      "airport_code": "VIDP",
+      "alternate_ident": "DEL",
+      "code_icao": "VIDP",
+      "code_iata": "DEL",
+      "code_lid": null,
+      "name": "Indira Gandhi Int'l",
+      "type": "Airport",
+      "elevation": 777,
+      "city": "New Delhi",
+      "state": "",
+      "longitude": 77.103088,
+      "latitude": 28.5665,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "airport_flights_url": "/airports/VIDP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671093443
+  },
+  {
+    "icao_code": "ZBAA",
+    "details": {
+      "airport_code": "ZBAA",
+      "alternate_ident": "PEK",
+      "code_icao": "ZBAA",
+      "code_iata": "PEK",
+      "code_lid": null,
+      "name": "Beijing Capital Int'l",
+      "type": "Airport",
+      "elevation": 116,
+      "city": "Beijing",
+      "state": "",
+      "longitude": 116.584556,
+      "latitude": 40.080111,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Beijing_Capital_International_Airport",
+      "airport_flights_url": "/airports/ZBAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671095020
+  },
+  {
+    "icao_code": "ZGGG",
+    "details": {
+      "airport_code": "ZGGG",
+      "alternate_ident": "CAN",
+      "code_icao": "ZGGG",
+      "code_iata": "CAN",
+      "code_lid": null,
+      "name": "Guangzhou Baiyun Int'l",
+      "type": "Airport",
+      "elevation": 50,
+      "city": "Guangzhou",
+      "state": "Guangdong",
+      "longitude": 113.298786,
+      "latitude": 23.392436,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Guangzhou_Baiyun_International_Airport",
+      "airport_flights_url": "/airports/ZGGG/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671096586
+  },
+  {
+    "icao_code": "VHHH",
+    "details": {
+      "airport_code": "VHHH",
+      "alternate_ident": "HKG",
+      "code_icao": "VHHH",
+      "code_iata": "HKG",
+      "code_lid": null,
+      "name": "Hong Kong Int'l",
+      "type": "Airport",
+      "elevation": 28,
+      "city": "Hong Kong",
+      "state": "",
+      "longitude": 113.914603,
+      "latitude": 22.308919,
+      "timezone": "Asia/Hong_Kong",
+      "country_code": "HK",
+      "wiki_url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport",
+      "airport_flights_url": "/airports/VHHH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672124760
+  },
+  {
+    "icao_code": "RCTP",
+    "details": {
+      "airport_code": "RCTP",
+      "alternate_ident": "TPE",
+      "code_icao": "RCTP",
+      "code_iata": "TPE",
+      "code_lid": null,
+      "name": "Taiwan Taoyuan Int'l",
+      "type": "Airport",
+      "elevation": 107,
+      "city": "Taipei",
+      "state": "",
+      "longitude": 121.232822,
+      "latitude": 25.077731,
+      "timezone": "Asia/Taipei",
+      "country_code": "TW",
+      "wiki_url": "https://en.wikipedia.org/wiki/Taiwan_Taoyuan_International_Airport",
+      "airport_flights_url": "/airports/RCTP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672127347
+  },
+  {
+    "icao_code": "HECA",
+    "details": {
+      "airport_code": "HECA",
+      "alternate_ident": "CAI",
+      "code_icao": "HECA",
+      "code_iata": "CAI",
+      "code_lid": null,
+      "name": "Cairo Int'l",
+      "type": "Airport",
+      "elevation": 382,
+      "city": "Cairo",
+      "state": "",
+      "longitude": 31.405556,
+      "latitude": 30.121944,
+      "timezone": "Africa/Cairo",
+      "country_code": "EG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cairo_International_Airport",
+      "airport_flights_url": "/airports/HECA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672129930
+  },
+  {
+    "icao_code": "OMDB",
+    "details": {
+      "airport_code": "OMDB",
+      "alternate_ident": "DXB",
+      "code_icao": "OMDB",
+      "code_iata": "DXB",
+      "code_lid": null,
+      "name": "Dubai Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Dubai",
+      "state": "",
+      "longitude": 55.364278,
+      "latitude": 25.254997,
+      "timezone": "Asia/Dubai",
+      "country_code": "AE",
+      "wiki_url": "https://en.wikipedia.org/wiki/Dubai_International_Airport",
+      "airport_flights_url": "/airports/OMDB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672132514
+  },
+  {
+    "icao_code": "RJAA",
+    "details": {
+      "airport_code": "RJAA",
+      "alternate_ident": "NRT",
+      "code_icao": "RJAA",
+      "code_iata": "NRT",
+      "code_lid": null,
+      "name": "Narita Int'l",
+      "type": "Airport",
+      "elevation": 141,
+      "city": "Tokyo (Narita)",
+      "state": "",
+      "longitude": 140.386389,
+      "latitude": 35.764722,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Narita_International_Airport",
+      "airport_flights_url": "/airports/RJAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672135096
+  },
+  {
+    "icao_code": "RJBB",
+    "details": {
+      "airport_code": "RJBB",
+      "alternate_ident": "KIX",
+      "code_icao": "RJBB",
+      "code_iata": "KIX",
+      "code_lid": null,
+      "name": "Kansai Int'l",
+      "type": "Airport",
+      "elevation": 26,
+      "city": "Izumisano",
+      "state": "Osaka",
+      "longitude": 135.244072,
+      "latitude": 34.427306,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+      "airport_flights_url": "/airports/RJBB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672137677
+  },
+  {
+    "icao_code": "WMKK",
+    "details": {
+      "airport_code": "WMKK",
+      "alternate_ident": "KUL",
+      "code_icao": "WMKK",
+      "code_iata": "KUL",
+      "code_lid": null,
+      "name": "Kuala Lumpur Int'l",
+      "type": "Airport",
+      "elevation": 70,
+      "city": "Sepang",
+      "state": "Selangor",
+      "longitude": 101.698056,
+      "latitude": 2.743333,
+      "timezone": "Asia/Kuala_Lumpur",
+      "country_code": "MY",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+      "airport_flights_url": "/airports/WMKK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672140247
+  },
+  {
+    "icao_code": "WSSS",
+    "details": {
+      "airport_code": "WSSS",
+      "alternate_ident": "SIN",
+      "code_icao": "WSSS",
+      "code_iata": "SIN",
+      "code_lid": null,
+      "name": "Singapore Changi",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Singapore",
+      "state": "",
+      "longitude": 103.987458,
+      "latitude": 1.355717,
+      "timezone": "Asia/Singapore",
+      "country_code": "SG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Singapore_Changi_Airport",
+      "airport_flights_url": "/airports/WSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672142827
+  },
+  {
+    "icao_code": "LTFM",
+    "details": {
+      "airport_code": "LTFM",
+      "alternate_ident": "IST",
+      "code_icao": "LTFM",
+      "code_iata": "IST",
+      "code_lid": null,
+      "name": "Istanbul Airport",
+      "type": "Airport",
+      "elevation": 325,
+      "city": "Istanbul",
+      "state": "",
+      "longitude": 28.727778,
+      "latitude": 41.262222,
+      "timezone": "Europe/Istanbul",
+      "country_code": "TR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Istanbul_New_Airport",
+      "airport_flights_url": "/airports/LTFM/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672145399
+  },
+  {
+    "icao_code": "EGLL",
+    "details": {
+      "airport_code": "EGLL",
+      "alternate_ident": "LHR",
+      "code_icao": "EGLL",
+      "code_iata": "LHR",
+      "code_lid": null,
+      "name": "London Heathrow",
+      "type": "Airport",
+      "elevation": 83,
+      "city": "London",
+      "state": "England",
+      "longitude": -0.461389,
+      "latitude": 51.4775,
+      "timezone": "Europe/London",
+      "country_code": "GB",
+      "wiki_url": "https://en.wikipedia.org/wiki/London_Heathrow_Airport",
+      "airport_flights_url": "/airports/EGLL/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672147986
+  },
+  {
+    "icao_code": "VTBS",
+    "details": {
+      "airport_code": "VTBS",
+      "alternate_ident": "BKK",
+      "code_icao": "VTBS",
+      "code_iata": "BKK",
+      "code_lid": null,
+      "name": "Suvarnabhumi Bangkok Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Bangkok",
+      "state": "",
+      "longitude": 100.747283,
+      "latitude": 13.681108,
+      "timezone": "Asia/Bangkok",
+      "country_code": "TH",
+      "wiki_url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "airport_flights_url": "/airports/VTBS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672150559
+  },
+  {
+    "icao_code": "WIII",
+    "details": {
+      "airport_code": "WIII",
+      "alternate_ident": "CGK",
+      "code_icao": "WIII",
+      "code_iata": "CGK",
+      "code_lid": null,
+      "name": "Jakarta-Soekarno-Hatta Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Tangerang",
+      "state": "",
+      "longitude": 106.655897,
+      "latitude": -6.125567,
+      "timezone": "Asia/Jakarta",
+      "country_code": "ID",
+      "wiki_url": "https://en.wikipedia.org/wiki/Soekarno-Hatta_International_Airport",
+      "airport_flights_url": "/airports/WIII/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672153142
+  },
+  {
+    "icao_code": "KMCO",
+    "details": {
+      "airport_code": "KMCO",
+      "alternate_ident": "MCO",
+      "code_icao": "KMCO",
+      "code_iata": "MCO",
+      "code_lid": "MCO",
+      "name": "Orlando Intl",
+      "type": "Airport",
+      "elevation": 96,
+      "city": "Orlando",
+      "state": "FL",
+      "longitude": -81.309,
+      "latitude": 28.4293889,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/Orlando_International_Airport",
+      "airport_flights_url": "/airports/KMCO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672155711
+  },
+  {
+    "icao_code": "SKBO",
+    "details": {
+      "airport_code": "SKBO",
+      "alternate_ident": "BOG",
+      "code_icao": "SKBO",
+      "code_iata": "BOG",
+      "code_lid": null,
+      "name": "El Dorado Int'l",
+      "type": "Airport",
+      "elevation": 8361,
+      "city": "Bogota",
+      "state": "",
+      "longitude": -74.146947,
+      "latitude": 4.701594,
+      "timezone": "America/Bogota",
+      "country_code": "CO",
+      "wiki_url": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
+      "airport_flights_url": "/airports/SKBO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672158296
+  },
+  {
+    "icao_code": "MMUN",
+    "details": {
+      "airport_code": "MMUN",
+      "alternate_ident": "CUN",
+      "code_icao": "MMUN",
+      "code_iata": "CUN",
+      "code_lid": null,
+      "name": "Cancun Int'l",
+      "type": "Airport",
+      "elevation": 20,
+      "city": "Cancun",
+      "state": "Quintana Roo",
+      "longitude": -86.877083,
+      "latitude": 21.036528,
+      "timezone": "America/Cancun",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cancún_International_Airport",
+      "airport_flights_url": "/airports/MMUN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672160872
+  },
+  {
+    "icao_code": "MMMX",
+    "details": {
+      "airport_code": "MMMX",
+      "alternate_ident": "MEX",
+      "code_icao": "MMMX",
+      "code_iata": "MEX",
+      "code_lid": null,
+      "name": "Lic. Benito Juarez Int'l",
+      "type": "Airport",
+      "elevation": 7316,
+      "city": "Mexico City",
+      "state": "",
+      "longitude": -99.072097,
+      "latitude": 19.436303,
+      "timezone": "America/Mexico_City",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Benito_Juárez_International_Airport",
+      "airport_flights_url": "/airports/MMMX/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672163449
+  },
+  {
+    "icao_code": "ZSSS",
+    "details": {
+      "airport_code": "ZSSS",
+      "alternate_ident": "SHA",
+      "code_icao": "ZSSS",
+      "code_iata": "SHA",
+      "code_lid": null,
+      "name": "Shanghai Hongqiao Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Shanghai",
+      "state": "",
+      "longitude": 121.336319,
+      "latitude": 31.197875,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Shanghai_Hongqiao_International_Airport",
+      "airport_flights_url": "/airports/ZSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672166023
+  },
+  {
+    "icao_code": "RKSI",
+    "details": {
+      "airport_code": "RKSI",
+      "alternate_ident": "ICN",
+      "code_icao": "RKSI",
+      "code_iata": "ICN",
+      "code_lid": null,
+      "name": "Incheon Int'l",
+      "type": "Airport",
+      "elevation": 23,
+      "city": "Seoul (Incheon)",
+      "state": "",
+      "longitude": 126.44,
+      "latitude": 37.463333,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Incheon_International_Airport",
+      "airport_flights_url": "/airports/RKSI/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672168590
+  },
+  {
+    "icao_code": "KJFK",
+    "details": {
+      "airport_code": "KJFK",
+      "alternate_ident": "JFK",
+      "code_icao": "KJFK",
+      "code_iata": "JFK",
+      "code_lid": "JFK",
+      "name": "John F Kennedy Intl",
+      "type": "Airport",
+      "elevation": 13,
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.7786922,
+      "latitude": 40.6399281,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/John_F_Kennedy_International",
+      "airport_flights_url": "/airports/KJFK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672171172
+  },
+  {
+    "icao_code": "CYYZ",
+    "details": {
+      "airport_code": "CYYZ",
+      "alternate_ident": "YYZ",
+      "code_icao": "CYYZ",
+      "code_iata": "YYZ",
+      "code_lid": null,
+      "name": "Toronto Pearson Int'l",
+      "type": "Airport",
+      "elevation": 569,
+      "city": "Toronto",
+      "state": "Ontario",
+      "longitude": -79.630556,
+      "latitude": 43.677223,
+      "timezone": "America/Toronto",
+      "country_code": "CA",
+      "wiki_url": "https://en.wikipedia.org/wiki/Toronto_Pearson_International_Airport",
+      "airport_flights_url": "/airports/CYYZ/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672173744
+  },
+  {
+    "icao_code": "RKPC",
+    "details": {
+      "airport_code": "RKPC",
+      "alternate_ident": "CJU",
+      "code_icao": "RKPC",
+      "code_iata": "CJU",
+      "code_lid": null,
+      "name": "Jeju Int'l",
+      "type": "Airport",
+      "elevation": 118,
+      "city": "Jeju",
+      "state": "",
+      "longitude": 126.493028,
+      "latitude": 33.511306,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Jeju_International_Airport",
+      "airport_flights_url": "/airports/RKPC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670332316
+  },
+  {
+    "icao_code": "RKSS",
+    "details": {
+      "airport_code": "RKSS",
+      "alternate_ident": "GMP",
+      "code_icao": "RKSS",
+      "code_iata": "GMP",
+      "code_lid": null,
+      "name": "Gimpo Int'l",
+      "type": "Airport",
+      "elevation": 58,
+      "city": "Seoul",
+      "state": "",
+      "longitude": 126.790586,
+      "latitude": 37.558311,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Gimpo_International_Airport",
+      "airport_flights_url": "/airports/RKSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670333892
+  },
+  {
+    "icao_code": "RJCC",
+    "details": {
+      "airport_code": "RJCC",
+      "alternate_ident": "CTS",
+      "code_icao": "RJCC",
+      "code_iata": "CTS",
+      "code_lid": null,
+      "name": "New Chitose",
+      "type": "Airport",
+      "elevation": 82,
+      "city": "Chitose",
+      "state": "Hokkaidō",
+      "longitude": 141.692283,
+      "latitude": 42.7752,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/New_Chitose_Airport",
+      "airport_flights_url": "/airports/RJCC/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670335471
+  },
+  {
+    "icao_code": "RJTT",
+    "details": {
+      "airport_code": "RJTT",
+      "alternate_ident": "HND",
+      "code_icao": "RJTT",
+      "code_iata": "HND",
+      "code_lid": null,
+      "name": "Tokyo Int'l (Haneda)",
+      "type": "Airport",
+      "elevation": 35,
+      "city": "Ota",
+      "state": "Tokyo",
+      "longitude": 139.779694,
+      "latitude": 35.552258,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Haneda_Airport",
+      "airport_flights_url": "/airports/RJTT/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670337039
+  },
+  {
+    "icao_code": "RJFF",
+    "details": {
+      "airport_code": "RJFF",
+      "alternate_ident": "FUK",
+      "code_icao": "RJFF",
+      "code_iata": "FUK",
+      "code_lid": null,
+      "name": "Fukuoka",
+      "type": "Airport",
+      "elevation": 32,
+      "city": "Fukuoka",
+      "state": "Fukuoka",
+      "longitude": 130.450197,
+      "latitude": 33.586639,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Fukuoka_Airport",
+      "airport_flights_url": "/airports/RJFF/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670374223
+  },
+  {
+    "icao_code": "VVNB",
+    "details": {
+      "airport_code": "VVNB",
+      "alternate_ident": "HAN",
+      "code_icao": "VVNB",
+      "code_iata": "HAN",
+      "code_lid": null,
+      "name": "Noi Bai Int'l",
+      "type": "Airport",
+      "elevation": 39,
+      "city": "Hanoi",
+      "state": "",
+      "longitude": 105.805556,
+      "latitude": 21.221667,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport",
+      "airport_flights_url": "/airports/VVNB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670375817
+  },
+  {
+    "icao_code": "VVTS",
+    "details": {
+      "airport_code": "VVTS",
+      "alternate_ident": "SGN",
+      "code_icao": "VVTS",
+      "code_iata": "SGN",
+      "code_lid": null,
+      "name": "Tan Son Nhat Int'l",
+      "type": "Airport",
+      "elevation": 33,
+      "city": "Ho Chi Minh City",
+      "state": "",
+      "longitude": 106.651856,
+      "latitude": 10.818797,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "country_code": "VN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Tan_Son_Nhat_International_Airport",
+      "airport_flights_url": "/airports/VVTS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670377384
+  },
+  {
+    "icao_code": "YSSY",
+    "details": {
+      "airport_code": "YSSY",
+      "alternate_ident": "SYD",
+      "code_icao": "YSSY",
+      "code_iata": "SYD",
+      "code_lid": null,
+      "name": "Sydney",
+      "type": "Airport",
+      "elevation": 21,
+      "city": "Sydney",
+      "state": "New South Wales",
+      "longitude": 151.177222,
+      "latitude": -33.946111,
+      "timezone": "Australia/Sydney",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Sydney_Airport",
+      "airport_flights_url": "/airports/YSSY/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670378946
+  },
+  {
+    "icao_code": "YMML",
+    "details": {
+      "airport_code": "YMML",
+      "alternate_ident": "MEL",
+      "code_icao": "YMML",
+      "code_iata": "MEL",
+      "code_lid": null,
+      "name": "Melbourne Tullamarine",
+      "type": "Airport",
+      "elevation": 434,
+      "city": "Melbourne",
+      "state": "Victoria",
+      "longitude": 144.843333,
+      "latitude": -37.673333,
+      "timezone": "Australia/Melbourne",
+      "country_code": "AU",
+      "wiki_url": "https://en.wikipedia.org/wiki/Melbourne_Airport",
+      "airport_flights_url": "/airports/YMML/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670958139
+  },
+  {
+    "icao_code": "OEJN",
+    "details": {
+      "airport_code": "OEJN",
+      "alternate_ident": "JED",
+      "code_icao": "OEJN",
+      "code_iata": "JED",
+      "code_lid": null,
+      "name": "King Abdulaziz Int'l",
+      "type": "Airport",
+      "elevation": 48,
+      "city": "Jeddah",
+      "state": "",
+      "longitude": 39.156536,
+      "latitude": 21.679564,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport",
+      "airport_flights_url": "/airports/OEJN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670959705
+  },
+  {
+    "icao_code": "OERK",
+    "details": {
+      "airport_code": "OERK",
+      "alternate_ident": "RUH",
+      "code_icao": "OERK",
+      "code_iata": "RUH",
+      "code_lid": null,
+      "name": "King Khalid Int'l",
+      "type": "Airport",
+      "elevation": 2049,
+      "city": "Riyadh",
+      "state": "",
+      "longitude": 46.698776,
+      "latitude": 24.95764,
+      "timezone": "Asia/Riyadh",
+      "country_code": "SA",
+      "wiki_url": "https://en.wikipedia.org/wiki/King_Khalid_International_Airport",
+      "airport_flights_url": "/airports/OERK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670961270
+  },
+  {
+    "icao_code": "ROAH",
+    "details": {
+      "airport_code": "ROAH",
+      "alternate_ident": "OKA",
+      "code_icao": "ROAH",
+      "code_iata": "OKA",
+      "code_lid": null,
+      "name": "Naha",
+      "type": "Airport",
+      "elevation": 12,
+      "city": "Naha",
+      "state": "Okinawa",
+      "longitude": 127.639136,
+      "latitude": 26.19466,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Naha_Airport",
+      "airport_flights_url": "/airports/ROAH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744670962846
+  },
+  {
+    "icao_code": "VABB",
+    "details": {
+      "airport_code": "VABB",
+      "alternate_ident": "BOM",
+      "code_icao": "VABB",
+      "code_iata": "BOM",
+      "code_lid": null,
+      "name": "Chatrapati Shivaji Int'l",
+      "type": "Airport",
+      "elevation": 37,
+      "city": "Mumbai",
+      "state": "",
+      "longitude": 72.867919,
+      "latitude": 19.088686,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_International_Airport",
+      "airport_flights_url": "/airports/VABB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671091867
+  },
+  {
+    "icao_code": "VIDP",
+    "details": {
+      "airport_code": "VIDP",
+      "alternate_ident": "DEL",
+      "code_icao": "VIDP",
+      "code_iata": "DEL",
+      "code_lid": null,
+      "name": "Indira Gandhi Int'l",
+      "type": "Airport",
+      "elevation": 777,
+      "city": "New Delhi",
+      "state": "",
+      "longitude": 77.103088,
+      "latitude": 28.5665,
+      "timezone": "Asia/Kolkata",
+      "country_code": "IN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "airport_flights_url": "/airports/VIDP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671093443
+  },
+  {
+    "icao_code": "ZBAA",
+    "details": {
+      "airport_code": "ZBAA",
+      "alternate_ident": "PEK",
+      "code_icao": "ZBAA",
+      "code_iata": "PEK",
+      "code_lid": null,
+      "name": "Beijing Capital Int'l",
+      "type": "Airport",
+      "elevation": 116,
+      "city": "Beijing",
+      "state": "",
+      "longitude": 116.584556,
+      "latitude": 40.080111,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Beijing_Capital_International_Airport",
+      "airport_flights_url": "/airports/ZBAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671095020
+  },
+  {
+    "icao_code": "ZGGG",
+    "details": {
+      "airport_code": "ZGGG",
+      "alternate_ident": "CAN",
+      "code_icao": "ZGGG",
+      "code_iata": "CAN",
+      "code_lid": null,
+      "name": "Guangzhou Baiyun Int'l",
+      "type": "Airport",
+      "elevation": 50,
+      "city": "Guangzhou",
+      "state": "Guangdong",
+      "longitude": 113.298786,
+      "latitude": 23.392436,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Guangzhou_Baiyun_International_Airport",
+      "airport_flights_url": "/airports/ZGGG/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744671096586
+  },
+  {
+    "icao_code": "VHHH",
+    "details": {
+      "airport_code": "VHHH",
+      "alternate_ident": "HKG",
+      "code_icao": "VHHH",
+      "code_iata": "HKG",
+      "code_lid": null,
+      "name": "Hong Kong Int'l",
+      "type": "Airport",
+      "elevation": 28,
+      "city": "Hong Kong",
+      "state": "",
+      "longitude": 113.914603,
+      "latitude": 22.308919,
+      "timezone": "Asia/Hong_Kong",
+      "country_code": "HK",
+      "wiki_url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport",
+      "airport_flights_url": "/airports/VHHH/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672124760
+  },
+  {
+    "icao_code": "RCTP",
+    "details": {
+      "airport_code": "RCTP",
+      "alternate_ident": "TPE",
+      "code_icao": "RCTP",
+      "code_iata": "TPE",
+      "code_lid": null,
+      "name": "Taiwan Taoyuan Int'l",
+      "type": "Airport",
+      "elevation": 107,
+      "city": "Taipei",
+      "state": "",
+      "longitude": 121.232822,
+      "latitude": 25.077731,
+      "timezone": "Asia/Taipei",
+      "country_code": "TW",
+      "wiki_url": "https://en.wikipedia.org/wiki/Taiwan_Taoyuan_International_Airport",
+      "airport_flights_url": "/airports/RCTP/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672127347
+  },
+  {
+    "icao_code": "HECA",
+    "details": {
+      "airport_code": "HECA",
+      "alternate_ident": "CAI",
+      "code_icao": "HECA",
+      "code_iata": "CAI",
+      "code_lid": null,
+      "name": "Cairo Int'l",
+      "type": "Airport",
+      "elevation": 382,
+      "city": "Cairo",
+      "state": "",
+      "longitude": 31.405556,
+      "latitude": 30.121944,
+      "timezone": "Africa/Cairo",
+      "country_code": "EG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cairo_International_Airport",
+      "airport_flights_url": "/airports/HECA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672129930
+  },
+  {
+    "icao_code": "OMDB",
+    "details": {
+      "airport_code": "OMDB",
+      "alternate_ident": "DXB",
+      "code_icao": "OMDB",
+      "code_iata": "DXB",
+      "code_lid": null,
+      "name": "Dubai Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Dubai",
+      "state": "",
+      "longitude": 55.364278,
+      "latitude": 25.254997,
+      "timezone": "Asia/Dubai",
+      "country_code": "AE",
+      "wiki_url": "https://en.wikipedia.org/wiki/Dubai_International_Airport",
+      "airport_flights_url": "/airports/OMDB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672132514
+  },
+  {
+    "icao_code": "RJAA",
+    "details": {
+      "airport_code": "RJAA",
+      "alternate_ident": "NRT",
+      "code_icao": "RJAA",
+      "code_iata": "NRT",
+      "code_lid": null,
+      "name": "Narita Int'l",
+      "type": "Airport",
+      "elevation": 141,
+      "city": "Tokyo (Narita)",
+      "state": "",
+      "longitude": 140.386389,
+      "latitude": 35.764722,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Narita_International_Airport",
+      "airport_flights_url": "/airports/RJAA/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672135096
+  },
+  {
+    "icao_code": "RJBB",
+    "details": {
+      "airport_code": "RJBB",
+      "alternate_ident": "KIX",
+      "code_icao": "RJBB",
+      "code_iata": "KIX",
+      "code_lid": null,
+      "name": "Kansai Int'l",
+      "type": "Airport",
+      "elevation": 26,
+      "city": "Izumisano",
+      "state": "Osaka",
+      "longitude": 135.244072,
+      "latitude": 34.427306,
+      "timezone": "Asia/Tokyo",
+      "country_code": "JP",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+      "airport_flights_url": "/airports/RJBB/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672137677
+  },
+  {
+    "icao_code": "WMKK",
+    "details": {
+      "airport_code": "WMKK",
+      "alternate_ident": "KUL",
+      "code_icao": "WMKK",
+      "code_iata": "KUL",
+      "code_lid": null,
+      "name": "Kuala Lumpur Int'l",
+      "type": "Airport",
+      "elevation": 70,
+      "city": "Sepang",
+      "state": "Selangor",
+      "longitude": 101.698056,
+      "latitude": 2.743333,
+      "timezone": "Asia/Kuala_Lumpur",
+      "country_code": "MY",
+      "wiki_url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+      "airport_flights_url": "/airports/WMKK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672140247
+  },
+  {
+    "icao_code": "WSSS",
+    "details": {
+      "airport_code": "WSSS",
+      "alternate_ident": "SIN",
+      "code_icao": "WSSS",
+      "code_iata": "SIN",
+      "code_lid": null,
+      "name": "Singapore Changi",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Singapore",
+      "state": "",
+      "longitude": 103.987458,
+      "latitude": 1.355717,
+      "timezone": "Asia/Singapore",
+      "country_code": "SG",
+      "wiki_url": "https://en.wikipedia.org/wiki/Singapore_Changi_Airport",
+      "airport_flights_url": "/airports/WSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672142827
+  },
+  {
+    "icao_code": "LTFM",
+    "details": {
+      "airport_code": "LTFM",
+      "alternate_ident": "IST",
+      "code_icao": "LTFM",
+      "code_iata": "IST",
+      "code_lid": null,
+      "name": "Istanbul Airport",
+      "type": "Airport",
+      "elevation": 325,
+      "city": "Istanbul",
+      "state": "",
+      "longitude": 28.727778,
+      "latitude": 41.262222,
+      "timezone": "Europe/Istanbul",
+      "country_code": "TR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Istanbul_New_Airport",
+      "airport_flights_url": "/airports/LTFM/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672145399
+  },
+  {
+    "icao_code": "EGLL",
+    "details": {
+      "airport_code": "EGLL",
+      "alternate_ident": "LHR",
+      "code_icao": "EGLL",
+      "code_iata": "LHR",
+      "code_lid": null,
+      "name": "London Heathrow",
+      "type": "Airport",
+      "elevation": 83,
+      "city": "London",
+      "state": "England",
+      "longitude": -0.461389,
+      "latitude": 51.4775,
+      "timezone": "Europe/London",
+      "country_code": "GB",
+      "wiki_url": "https://en.wikipedia.org/wiki/London_Heathrow_Airport",
+      "airport_flights_url": "/airports/EGLL/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672147986
+  },
+  {
+    "icao_code": "VTBS",
+    "details": {
+      "airport_code": "VTBS",
+      "alternate_ident": "BKK",
+      "code_icao": "VTBS",
+      "code_iata": "BKK",
+      "code_lid": null,
+      "name": "Suvarnabhumi Bangkok Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Bangkok",
+      "state": "",
+      "longitude": 100.747283,
+      "latitude": 13.681108,
+      "timezone": "Asia/Bangkok",
+      "country_code": "TH",
+      "wiki_url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+      "airport_flights_url": "/airports/VTBS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672150559
+  },
+  {
+    "icao_code": "WIII",
+    "details": {
+      "airport_code": "WIII",
+      "alternate_ident": "CGK",
+      "code_icao": "WIII",
+      "code_iata": "CGK",
+      "code_lid": null,
+      "name": "Jakarta-Soekarno-Hatta Int'l",
+      "type": "Airport",
+      "elevation": 34,
+      "city": "Tangerang",
+      "state": "",
+      "longitude": 106.655897,
+      "latitude": -6.125567,
+      "timezone": "Asia/Jakarta",
+      "country_code": "ID",
+      "wiki_url": "https://en.wikipedia.org/wiki/Soekarno-Hatta_International_Airport",
+      "airport_flights_url": "/airports/WIII/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672153142
+  },
+  {
+    "icao_code": "KMCO",
+    "details": {
+      "airport_code": "KMCO",
+      "alternate_ident": "MCO",
+      "code_icao": "KMCO",
+      "code_iata": "MCO",
+      "code_lid": "MCO",
+      "name": "Orlando Intl",
+      "type": "Airport",
+      "elevation": 96,
+      "city": "Orlando",
+      "state": "FL",
+      "longitude": -81.309,
+      "latitude": 28.4293889,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/Orlando_International_Airport",
+      "airport_flights_url": "/airports/KMCO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672155711
+  },
+  {
+    "icao_code": "SKBO",
+    "details": {
+      "airport_code": "SKBO",
+      "alternate_ident": "BOG",
+      "code_icao": "SKBO",
+      "code_iata": "BOG",
+      "code_lid": null,
+      "name": "El Dorado Int'l",
+      "type": "Airport",
+      "elevation": 8361,
+      "city": "Bogota",
+      "state": "",
+      "longitude": -74.146947,
+      "latitude": 4.701594,
+      "timezone": "America/Bogota",
+      "country_code": "CO",
+      "wiki_url": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
+      "airport_flights_url": "/airports/SKBO/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672158296
+  },
+  {
+    "icao_code": "MMUN",
+    "details": {
+      "airport_code": "MMUN",
+      "alternate_ident": "CUN",
+      "code_icao": "MMUN",
+      "code_iata": "CUN",
+      "code_lid": null,
+      "name": "Cancun Int'l",
+      "type": "Airport",
+      "elevation": 20,
+      "city": "Cancun",
+      "state": "Quintana Roo",
+      "longitude": -86.877083,
+      "latitude": 21.036528,
+      "timezone": "America/Cancun",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cancún_International_Airport",
+      "airport_flights_url": "/airports/MMUN/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672160872
+  },
+  {
+    "icao_code": "MMMX",
+    "details": {
+      "airport_code": "MMMX",
+      "alternate_ident": "MEX",
+      "code_icao": "MMMX",
+      "code_iata": "MEX",
+      "code_lid": null,
+      "name": "Lic. Benito Juarez Int'l",
+      "type": "Airport",
+      "elevation": 7316,
+      "city": "Mexico City",
+      "state": "",
+      "longitude": -99.072097,
+      "latitude": 19.436303,
+      "timezone": "America/Mexico_City",
+      "country_code": "MX",
+      "wiki_url": "https://en.wikipedia.org/wiki/Benito_Juárez_International_Airport",
+      "airport_flights_url": "/airports/MMMX/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672163449
+  },
+  {
+    "icao_code": "ZSSS",
+    "details": {
+      "airport_code": "ZSSS",
+      "alternate_ident": "SHA",
+      "code_icao": "ZSSS",
+      "code_iata": "SHA",
+      "code_lid": null,
+      "name": "Shanghai Hongqiao Int'l",
+      "type": "Airport",
+      "elevation": 10,
+      "city": "Shanghai",
+      "state": "",
+      "longitude": 121.336319,
+      "latitude": 31.197875,
+      "timezone": "Asia/Shanghai",
+      "country_code": "CN",
+      "wiki_url": "https://en.wikipedia.org/wiki/Shanghai_Hongqiao_International_Airport",
+      "airport_flights_url": "/airports/ZSSS/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672166023
+  },
+  {
+    "icao_code": "RKSI",
+    "details": {
+      "airport_code": "RKSI",
+      "alternate_ident": "ICN",
+      "code_icao": "RKSI",
+      "code_iata": "ICN",
+      "code_lid": null,
+      "name": "Incheon Int'l",
+      "type": "Airport",
+      "elevation": 23,
+      "city": "Seoul (Incheon)",
+      "state": "",
+      "longitude": 126.44,
+      "latitude": 37.463333,
+      "timezone": "Asia/Seoul",
+      "country_code": "KR",
+      "wiki_url": "https://en.wikipedia.org/wiki/Incheon_International_Airport",
+      "airport_flights_url": "/airports/RKSI/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672168590
+  },
+  {
+    "icao_code": "KJFK",
+    "details": {
+      "airport_code": "KJFK",
+      "alternate_ident": "JFK",
+      "code_icao": "KJFK",
+      "code_iata": "JFK",
+      "code_lid": "JFK",
+      "name": "John F Kennedy Intl",
+      "type": "Airport",
+      "elevation": 13,
+      "city": "New York",
+      "state": "NY",
+      "longitude": -73.7786922,
+      "latitude": 40.6399281,
+      "timezone": "America/New_York",
+      "country_code": "US",
+      "wiki_url": "http://en.wikipedia.org/wiki/John_F_Kennedy_International",
+      "airport_flights_url": "/airports/KJFK/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672171172
+  },
+  {
+    "icao_code": "CYYZ",
+    "details": {
+      "airport_code": "CYYZ",
+      "alternate_ident": "YYZ",
+      "code_icao": "CYYZ",
+      "code_iata": "YYZ",
+      "code_lid": null,
+      "name": "Toronto Pearson Int'l",
+      "type": "Airport",
+      "elevation": 569,
+      "city": "Toronto",
+      "state": "Ontario",
+      "longitude": -79.630556,
+      "latitude": 43.677223,
+      "timezone": "America/Toronto",
+      "country_code": "CA",
+      "wiki_url": "https://en.wikipedia.org/wiki/Toronto_Pearson_International_Airport",
+      "airport_flights_url": "/airports/CYYZ/flights",
+      "alternatives": []
+    },
+    "timestamp": 1744672173744
+  },
+  {
+    "airport_code": "ALL",
+    "delay_data": {
+      "delays": [
+        {
+          "airport": "CYVR",
+          "category": "other",
+          "color": "red",
+          "delay_secs": 5400,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "red",
+              "delay_secs": 5400,
+              "reason": "inbound flights delayed at their origin an average of 1 hours 30 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "KMSP",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 3060,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1620,
+              "reason": "arrival delays for airborne aircraft an average of 27 minutes (and decreasing)"
+            },
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 3060,
+              "reason": "inbound flights delayed at their origin an average of 51 minutes"
+            }
+          ]
+        },
+        {
+          "airport": "LLBG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2880,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2880,
+              "reason": "arrival delays for airborne aircraft an average of 48 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LEPA",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2640,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2640,
+              "reason": "arrival delays for airborne aircraft an average of 44 minutes (and decreasing)"
+            }
+          ]
+        },
+        {
+          "airport": "KCVG",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 2640,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 2640,
+              "reason": "departure delays an average of 44 minutes (and increasing)"
+            }
+          ]
+        },
+        {
+          "airport": "LPPT",
+          "category": "other",
+          "color": "yellow",
+          "delay_secs": 1740,
+          "reasons": [
+            {
+              "category": "other",
+              "color": "yellow",
+              "delay_secs": 1740,
+              "reason": "arrival delays for airborne aircraft an average of 29 minutes (and increasing)"
+            }
+          ]
+        }
+      ],
+      "links": null,
+      "num_pages": 1
+    },
+    "timestamp": 1744673121401
   }
 ]
