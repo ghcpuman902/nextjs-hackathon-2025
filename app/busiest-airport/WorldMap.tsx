@@ -131,6 +131,15 @@ const drawGreatCircleLine = (
   return points
 }
 
+// Add debounce utility
+const debounce = <T extends (...args: any[]) => void>(fn: T, delay: number) => {
+  let timeoutId: NodeJS.Timeout
+  return (...args: Parameters<T>) => {
+    clearTimeout(timeoutId)
+    timeoutId = setTimeout(() => fn(...args), delay)
+  }
+}
+
 const WorldMap = ({
   airports = [],
   className = '',
@@ -140,11 +149,59 @@ const WorldMap = ({
 }: WorldMapProps) => {
   const containerRef = useRef<HTMLDivElement>(null)
   const svgRef = useRef<SVGSVGElement>(null)
+  const resizeObserverRef = useRef<ResizeObserver | null>(null)
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 })
   const [localSelectedAirport, setLocalSelectedAirport] = useState<Airport | null>(selectedAirport)
   const [userCoords, setUserCoords] = useState<[number, number] | null>(null)
   const [externalAirports, setExternalAirports] = useState<Airport[]>([])
-  
+
+  // Minimum dimensions to ensure the map is visible
+  const MIN_HEIGHT = 300
+
+  // Debounced resize handler
+  const handleResize = useCallback(
+    debounce((entries: ResizeObserverEntry[]) => {
+      if (!containerRef.current) return
+      
+      const entry = entries[0]
+      if (!entry) return
+      
+      const { width, height } = entry.contentRect
+      setDimensions({ 
+        width, 
+        height: Math.max(height, MIN_HEIGHT)
+      })
+    }, 100),
+    []
+  )
+
+  // Setup resize observer with improved initialization
+  useEffect(() => {
+    if (!containerRef.current) return
+
+    // Create and store resize observer
+    resizeObserverRef.current = new ResizeObserver(handleResize)
+    resizeObserverRef.current.observe(containerRef.current)
+
+    // Initial dimensions with a small delay to ensure parent layout is ready
+    const timeoutId = setTimeout(() => {
+      const { width, height } = containerRef.current!.getBoundingClientRect()
+      setDimensions({ 
+        width, 
+        height: Math.max(height, MIN_HEIGHT)
+      })
+    }, 0)
+
+    // Cleanup
+    return () => {
+      clearTimeout(timeoutId)
+      if (resizeObserverRef.current) {
+        resizeObserverRef.current.disconnect()
+        resizeObserverRef.current = null
+      }
+    }
+  }, [handleResize])
+
   // Update local state when prop changes
   useEffect(() => {
     setLocalSelectedAirport(selectedAirport)
@@ -173,13 +230,8 @@ const WorldMap = ({
     return [x * scale + offsetX, -y * scale + offsetY]
   }
 
+  // Calculate user location coordinates if available
   useEffect(() => {
-    if (!containerRef.current) return
-
-    const { width, height } = containerRef.current.getBoundingClientRect()
-    setDimensions({ width, height })
-
-    // Calculate user location coordinates if available
     if (userLocation?.latitude && userLocation?.longitude) {
       const coords = latLonToProjected(
         parseFloat(userLocation.latitude),
@@ -197,6 +249,7 @@ const WorldMap = ({
     }
   }, [onAirportSelect])
 
+  // Draw SVG content when dimensions change
   useEffect(() => {
     if (!svgRef.current || dimensions.width === 0) return
 
@@ -380,7 +433,7 @@ const WorldMap = ({
       })
     })
 
-    // Draw flight routes between all airport pairs from routes.json
+    // Draw flight routes
     const routesGroup = document.createElementNS('http://www.w3.org/2000/svg', 'g')
     routesGroup.setAttribute('class', 'flight-routes')
     contentGroup.appendChild(routesGroup)
@@ -532,40 +585,50 @@ const WorldMap = ({
 
     // Draw user location if available
     if (userCoords) {
-      // Remove canvas-specific code
+      const [projX, projY] = userCoords
+      const [px, py] = projectPoint([projX, projY], scale, offsetX, offsetY)
+
+      // Check if user location is within the elliptical boundary
+      const normalizedX = (px - offsetX) / (ellipseWidth / 2)
+      const normalizedY = (py - offsetY) / (ellipseHeight / 2)
+
+      if (normalizedX * normalizedX + normalizedY * normalizedY <= 1) {
+        const userLocationGroup = document.createElementNS('http://www.w3.org/2000/svg', 'g')
+        userLocationGroup.setAttribute('class', 'user-location-group')
+        contentGroup.appendChild(userLocationGroup)
+
+        const outerCircle = document.createElementNS('http://www.w3.org/2000/svg', 'circle')
+        outerCircle.setAttribute('cx', px.toString())
+        outerCircle.setAttribute('cy', py.toString())
+        outerCircle.setAttribute('r', '8')
+        outerCircle.setAttribute('class', 'user-location')
+        userLocationGroup.appendChild(outerCircle)
+
+        const innerCircle = document.createElementNS('http://www.w3.org/2000/svg', 'circle')
+        innerCircle.setAttribute('cx', px.toString())
+        innerCircle.setAttribute('cy', py.toString())
+        innerCircle.setAttribute('r', '4')
+        innerCircle.setAttribute('class', 'user-location-inner')
+        userLocationGroup.appendChild(innerCircle)
+      }
     }
 
   }, [airports, dimensions, localSelectedAirport, handleAirportClick, userCoords, externalAirports])
 
   return (
-    <div ref={containerRef} className={`relative w-full ${className}`}>
+    <div 
+      ref={containerRef} 
+      className={`relative w-full h-full min-h-[${MIN_HEIGHT}px] ${className}`}
+    >
       <svg
         ref={svgRef}
         width={dimensions.width}
         height={dimensions.height}
         viewBox={`0 0 ${dimensions.width} ${dimensions.height}`}
         preserveAspectRatio="xMidYMid meet"
-        className="border-0 rounded-none transition-colors duration-300"
+        className="w-full h-full border-0 rounded-none transition-colors duration-300"
         aria-label="Mollweide projection world map"
-      >
-        {/* User location marker */}
-        {userCoords && (
-          <g>
-            <circle
-              cx={userCoords[0]}
-              cy={userCoords[1]}
-              r="8"
-              className="user-location"
-            />
-            <circle
-              cx={userCoords[0]}
-              cy={userCoords[1]}
-              r="4"
-              className="user-location-inner"
-            />
-          </g>
-        )}
-      </svg>
+      />
     </div>
   )
 }

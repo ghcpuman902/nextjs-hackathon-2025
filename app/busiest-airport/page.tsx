@@ -8,7 +8,7 @@ export default function BusiestAirportPage() {
     const airportDelaysPromise = getAirportDelays()
     
     // Get the first airport's ICAO code to prefetch its flight data
-    const firstAirportIcao = Object.keys(airports)[0]
+    const firstAirportIcao = 'EGLL'
     
     return (
         <>

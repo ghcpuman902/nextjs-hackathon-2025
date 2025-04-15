@@ -5,7 +5,7 @@ import { transformAirportData } from '@/app/lib/flight-data-transform'
 import { waitUntil } from '@vercel/functions'
 
 export const dynamic = 'force-dynamic' // No caching - always fetch fresh data
-export const maxDuration = 10 // Allow up to 10s for the API call
+export const maxDuration = 60 // Allow up to 60s for the API call
 
 // export const revalidate = 86400 // 24 hours
 

@@ -154,14 +154,69 @@ export function transformFlightData(flight: FlightData): {
   if (!flight.ident || 
       !flight.origin?.code_icao || 
       !flight.destination?.code_icao || 
-      (!flight.actual_off && !flight.actual_on) ||
       flight.status === "result unknown") {
+    console.log('[Transform] Skipped flight - missing basic data:', {
+      ident: flight.ident,
+      origin: flight.origin?.code_icao,
+      destination: flight.destination?.code_icao,
+      status: flight.status
+    })
     return { flight: null, airports: {} }
   }
-
+  
   // Get base time for relative calculations
-  const baseTimeStr = flight.scheduled_on
-  if (!baseTimeStr) return { flight: null, airports: {} }
+  const baseTimeStr = flight.scheduled_on || flight.scheduled_out || flight.scheduled_off
+  if (!baseTimeStr) {
+    console.log('[Transform] Skipped flight - missing scheduled time:', {
+      ident: flight.ident,
+      scheduled_on: flight.scheduled_on,
+      scheduled_out: flight.scheduled_out,
+      scheduled_off: flight.scheduled_off
+    })
+    return { flight: null, airports: {} }
+  }
+  
+  // Status-based validation
+  const status = (flight.status || '').toLowerCase()
+  
+  // For scheduled flights, verify we have scheduled time info
+  if (status.includes('scheduled')) {
+    if (!flight.scheduled_out && !flight.scheduled_off) {
+      console.log('[Transform] Skipped scheduled flight - missing scheduled times:', {
+        ident: flight.ident,
+        status: flight.status,
+        scheduled_out: flight.scheduled_out,
+        scheduled_off: flight.scheduled_off
+      })
+      return { flight: null, airports: {} }
+    }
+  }
+  
+  // For in-progress flights (taxiing, en route), verify we have departure info
+  if ((status.includes('taxiing') || status.includes('on the way')) && 
+      !flight.actual_out && !flight.actual_off && !flight.estimated_off) {
+    console.log('[Transform] Skipped in-progress flight - missing departure info:', {
+      ident: flight.ident,
+      status: flight.status,
+      actual_out: flight.actual_out,
+      actual_off: flight.actual_off,
+      estimated_off: flight.estimated_off
+    })
+    return { flight: null, airports: {} }
+  }
+  
+  // For completed flights, verify we have arrival info
+  if ((status.includes('arrived') || status.includes('landed')) && 
+      !flight.actual_on && !flight.actual_in) {
+    console.log('[Transform] Skipped completed flight - missing arrival info:', {
+      ident: flight.ident,
+      status: flight.status,
+      actual_on: flight.actual_on,
+      actual_in: flight.actual_in
+    })
+    return { flight: null, airports: {} }
+  }
+  
   const baseTime = new Date(baseTimeStr).getTime()
 
   // Calculate relative times
@@ -292,19 +347,57 @@ export function transformFlightData(flight: FlightData): {
 export function transformAirportData(data: any) {
   if (!data) return null
 
+  console.log('[Transform] Raw data received:', {
+    hasArrivals: !!data.arrivals?.length,
+    hasDepartures: !!data.departures?.length,
+    hasScheduledArrivals: !!data.scheduled_arrivals?.length,
+    hasScheduledDepartures: !!data.scheduled_departures?.length,
+    scheduledDeparturesSample: data.scheduled_departures?.[0]
+  })
+
   // Transform all flights
-  const transformFlights = (flights: any[]) => 
-    flights.map(flight => {
+  const transformFlights = (flights: any[], type: string) => {
+    if (!flights?.length) {
+      console.log(`[Transform] No ${type} flights to transform`)
+      return []
+    }
+    
+    const transformed = flights.map(flight => {
       const result = transformFlightData(flight)
+      if (!result.flight) {
+        console.log(`[Transform] Skipped ${type} flight:`, {
+          ident: flight.ident,
+          status: flight.status,
+          scheduled_out: flight.scheduled_out,
+          scheduled_off: flight.scheduled_off
+        })
+      }
       return result.flight
     }).filter(Boolean)
 
-  return {
-    arrivals: transformFlights(data.arrivals),
-    departures: transformFlights(data.departures),
-    scheduled_arrivals: transformFlights(data.scheduled_arrivals),
-    scheduled_departures: transformFlights(data.scheduled_departures),
+    console.log(`[Transform] ${type} transformation results:`, {
+      inputCount: flights.length,
+      outputCount: transformed.length
+    })
+    
+    return transformed
+  }
+
+  const result = {
+    arrivals: transformFlights(data.arrivals, 'arrivals'),
+    departures: transformFlights(data.departures, 'departures'),
+    scheduled_arrivals: transformFlights(data.scheduled_arrivals, 'scheduled_arrivals'),
+    scheduled_departures: transformFlights(data.scheduled_departures, 'scheduled_departures'),
     links: data.links,
     num_pages: data.num_pages
   }
+
+  console.log('[Transform] Final transformed data:', {
+    arrivalsCount: result.arrivals.length,
+    departuresCount: result.departures.length,
+    scheduledArrivalsCount: result.scheduled_arrivals.length,
+    scheduledDeparturesCount: result.scheduled_departures.length
+  })
+
+  return result
 } 

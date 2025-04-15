@@ -16,15 +16,6 @@ const isAirportCode = (str: string): boolean => {
   return isIATA || isICAO
 }
 
-// Helper function to convert IATA to ICAO code
-const iataToIcao = (iata: string): string => {
-  // For US airports, add 'K' prefix
-  if (iata.length === 3) {
-    return `K${iata}`
-  }
-  return iata
-}
-
 interface AirportDetailsProps {
   airports: Airport[]
   selectedAirport: Airport | null
@@ -131,14 +122,12 @@ export default function AirportDetails({
 
       // If no match found in our list, try to fetch from external API
       try {
-        // Convert IATA to ICAO if needed
-        const icaoCode = code.length === 3 ? iataToIcao(code) : code
-        const externalAirport = await getAirportDetails(icaoCode)
+        const externalAirport = await getAirportDetails(code)
         
         if (externalAirport) {
           // Create an Airport object from the external data
           const newAirport: Airport = {
-            icao_code: externalAirport.code_icao || icaoCode,
+            icao_code: externalAirport.code_icao || code,
             iata_code: externalAirport.code_iata || code,
             name: externalAirport.name,
             city: externalAirport.city,

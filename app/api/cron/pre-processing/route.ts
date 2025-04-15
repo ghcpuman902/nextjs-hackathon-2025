@@ -9,7 +9,7 @@ import { getCountryFlag } from '@/app/lib/airport-utils'
 // Your list of tracked airport ICAO codes
 const TARGET_AIRPORTS = Object.keys(BusiestAirportData) as Array<keyof typeof BusiestAirportData>
 const UPDATE_INTERVAL_MS = 30 * 60 * 1000 // 30 minutes
-const MAX_AIRPORTS_TO_UPDATE = 34
+const MAX_AIRPORTS_TO_UPDATE = 2
 const DATA_TTL_SECONDS = 60 * 60 * 24 * 30 // 30 days
 const LAST_UPDATE_TTL_SECONDS = 60 * 60 * 24 * 30 // 30 days
 const STATIC_INFO_TTL_SECONDS = 60 * 60 * 24 * 365 // 365 days for static info

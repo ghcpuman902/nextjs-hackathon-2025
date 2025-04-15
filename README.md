@@ -26,6 +26,55 @@ We want to help **before** you book, by showing:
 
 ---
 
+## 🗺️ App Overview
+
+This app provides a map-based flight and airport information interface with a powerful search field. Users can input either a **flight number** or an **airport code** (ICAO or IATA formats), and the app responds with detailed insights accordingly.
+
+### ✈️ Flight Search
+
+When users search for a **flight number**:
+- The app retrieves the **flight history** of the aircraft tied to that number.
+- It **determines the full route** of the flight (departure and arrival airports).
+- This route is then **displayed on the map** as a line between the two airports.
+- Instead of using a table-based view, a **new UI component** (already implemented but pending integration) presents the flight's history.
+- Aggregated statistics are computed, such as:
+  - **Average delay time**
+  - **Average gate-to-takeoff time**
+  - **Pushback durations**, etc.
+
+### 🛬 Airport Search
+
+When users search for an **airport code**:
+- The app retrieves all relevant flight data, including:
+  - **Arrivals**
+  - **Departures**
+  - **Scheduled arrivals**
+  - **Scheduled departures**
+- Each connected **route** is plotted onto the map.
+- Routes are annotated with their **predicted delay status** (e.g. delayed vs. on time).
+- A **route** is defined as a (uni/bi)directional edge between the target airport and any other connected airport in the dataset.
+- Each route carries **average statistics**, calculated by:
+  - Collecting **all flights** associated with that route (inbound and outbound).
+  - Computing the **average delay factor** across these flights.
+- The app also displays **airport-specific statistics** for the selected airport.
+
+### 🧠 Data Aggregation Logic
+
+- Routes are derived by grouping flights between airports.
+- Delay factors are computed **per flight**, then averaged **per route**.
+- Directionality of routes is preserved when applicable.
+- Statistics collected per route include:
+  - Average delay factor
+  - Number of flights
+  - Delay trends over time (optional/future)
+
+### 🚧 Work in Progress
+
+- Integration of the new **non-table flight UI** is pending.
+- Further enhancements are planned for delay analytics and display formats.
+
+---
+
 ## 🛠 Tech Stack
 
 - **Next.js 15 (App Router + Server Actions)**  
